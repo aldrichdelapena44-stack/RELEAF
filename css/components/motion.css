@@ -1,0 +1,38 @@
+/* RELEAF - ACCESSIBLE MOTION UTILITIES */
+
+/* Content is visible unless JavaScript enables the reveal. */
+
+[data-reveal] {
+  opacity: 1;
+  transform: none;
+
+  transition:
+    opacity var(--motion-slow) ease,
+    transform var(--motion-slow) ease;
+}
+
+[data-reveal].reveal-pending {
+  opacity: 0;
+  transform: translateY(18px);
+}
+
+[data-reveal].reveal-pending:focus-within {
+  opacity: 1;
+  transform: none;
+}
+
+[data-reveal].reveal-visible {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  [data-reveal],
+  [data-reveal].reveal-pending,
+  [data-reveal].reveal-visible {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}

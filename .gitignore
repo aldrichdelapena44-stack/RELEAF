@@ -1,0 +1,52 @@
+
+# Dependencies
+/node_modules/
+
+# Private environment files
+.env
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*
+
+# Cloudflare local data
+.wrangler/
+
+# Local backups
+.local-backups/
+
+# Firebase private credentials
+**/firebase-adminsdk*.json
+**/*service-account*.json
+
+# Private keys
+*.pem
+*.p12
+*.pfx
+*.key
+
+# Local databases and logs
+*.sqlite
+*.sqlite3
+*.db
+*.log
+
+# IntelliJ local settings
+.idea/
+*.iml
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Test output
+/coverage/
+
+# RELEAF local backups
+/_local-backups/
+
+# RELEAF GitHub upload exclusions
+/dist/
+/FA-R*.installed
+/service_worker.js
+/tests/*.before-cleanup-fix

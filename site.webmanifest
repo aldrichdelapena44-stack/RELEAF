@@ -1,0 +1,54 @@
+{
+  "id": "./",
+  "name": "RELEAF - Your Guide to Sustainable Living",
+  "short_name": "RELEAF",
+  "description": "Learn about sustainable plantation practices, pest control, waste management and recycling.",
+  "lang": "en-PH",
+  "dir": "ltr",
+  "start_url": "./#/welcome",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#F8F7EF",
+  "theme_color": "#273628",
+  "categories": [
+    "education",
+    "lifestyle"
+  ],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Plantation Management",
+      "short_name": "Plants",
+      "url": "./#/plantation"
+    },
+    {
+      "name": "Pest Control",
+      "short_name": "Pests",
+      "url": "./#/pests"
+    },
+    {
+      "name": "Waste Management",
+      "short_name": "Waste",
+      "url": "./#/waste"
+    },
+    {
+      "name": "Garden Reminders",
+      "short_name": "Reminders",
+      "url": "./#/notifications"
+    }
+  ]
+}

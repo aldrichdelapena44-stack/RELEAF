@@ -1,0 +1,325 @@
+/* =========================================================
+   RELEAF - PEST CONTROL EDUCATIONAL MODULE
+   ========================================================= */
+
+/* Overview */
+
+.pest-overview-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--grid-gap);
+}
+
+.pest-overview-grid .learning-card {
+  min-height: 260px;
+}
+
+.pest-overview-grid .learning-card__media img {
+  width: 76px;
+  height: 76px;
+  padding: 10px;
+  background: var(--color-surface-sage);
+  border-radius: var(--radius-md);
+}
+
+.pest-overview-grid .learning-card__description {
+  -webkit-line-clamp: unset;
+}
+
+.pest-overview-grid .learning-card__action {
+  justify-content: space-between;
+}
+
+/* Catalog */
+
+.pest-catalog .learning-card__media {
+  aspect-ratio: 1 / 1;
+  background:
+    radial-gradient(
+      ellipse at center,
+      var(--color-background),
+      var(--color-surface-sage)
+    );
+}
+
+.pest-catalog .learning-card__media img {
+  object-fit: contain;
+  max-height: 230px;
+}
+
+.pest-catalog .learning-card__badge {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+.pest-catalog .learning-card__action {
+  justify-content: space-between;
+}
+
+/* Individual pest detail */
+
+.pest-detail {
+  align-items: start;
+}
+
+.pest-scientific-name {
+  color: var(--color-text-muted);
+  font-size: 0.95rem;
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+}
+
+.pest-detail .education-image-panel {
+  background:
+    radial-gradient(
+      ellipse at center,
+      var(--color-background),
+      var(--color-surface-sage)
+    );
+}
+
+.pest-detail .spec-grid__item dd {
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+}
+
+.pest-detail-switcher {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 30px;
+  padding: 6px;
+  background: var(--color-surface-sage);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+}
+
+.pest-detail-switcher a {
+  flex: 1 1 180px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 12px 16px;
+  color: var(--color-primary);
+  border: 1px solid transparent;
+  border-radius: var(--radius-pill);
+  font-size: 0.875rem;
+  font-weight: 700;
+  text-align: center;
+}
+
+.pest-detail-switcher a:hover {
+  border-color: var(--color-border-strong);
+}
+
+.pest-detail-switcher a[aria-current="page"] {
+  color: var(--color-text-primary);
+  background: var(--color-accent);
+  border-color: var(--color-primary);
+}
+
+.pest-detail-panel {
+  display: grid;
+  gap: 14px;
+  padding: clamp(20px, 4vw, 30px);
+  background: var(--color-background);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-soft);
+}
+
+.pest-detail-panel h2 {
+  font-size: 1.25rem;
+}
+
+.pest-detail-panel p {
+  color: var(--color-text-muted);
+  line-height: 1.8;
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+}
+
+.pest-detail-panel--dark {
+  --color-focus: var(--color-focus-dark);
+
+  color: var(--color-text-light);
+  background: var(--color-surface-dark);
+  border-color: var(--color-border-dark);
+}
+
+.pest-detail-panel--dark h2 {
+  color: var(--color-accent);
+}
+
+.pest-detail-panel--dark p {
+  color: var(--color-text-light);
+}
+
+/* Identification guide */
+
+.pest-identification-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--grid-gap);
+}
+
+.pest-identification-card {
+  display: grid;
+  align-content: start;
+  gap: 16px;
+  min-width: 0;
+  padding: clamp(22px, 4vw, 32px);
+  background: var(--color-background);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-soft);
+}
+
+.pest-identification-card__heading {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.pest-identification-card h2 {
+  font-size: 1.2rem;
+  line-height: 1.4;
+}
+
+.pest-identification-card h3 {
+  color: var(--color-primary);
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+.pest-identification-card p {
+  color: var(--color-text-muted);
+  font-size: 0.95rem;
+  line-height: 1.8;
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+}
+
+.pest-identification-card:first-child,
+.pest-identification-card:last-child {
+  grid-column: 1 / -1;
+}
+
+.pest-identification-card:last-child {
+  --color-focus: var(--color-focus-dark);
+
+  color: var(--color-text-light);
+  background: var(--color-primary);
+  border-color: var(--color-border-dark);
+}
+
+.pest-identification-card:last-child h2 {
+  color: var(--color-accent);
+}
+
+.pest-identification-card:last-child p {
+  color: var(--color-text-light);
+}
+
+/* Causes, prevention and techniques */
+
+.pest-guidance-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--grid-gap);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.pest-guidance-card {
+  display: grid;
+  align-content: start;
+  gap: 18px;
+  min-width: 0;
+  padding: clamp(22px, 4vw, 32px);
+  background: var(--color-background);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-soft);
+}
+
+.pest-guidance-card__number,
+.pest-identification-card__number {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  color: var(--color-text-primary);
+  background: var(--color-accent);
+  border-radius: 50%;
+  font-family: var(--font-heading);
+  font-size: 0.85rem;
+  font-weight: 800;
+}
+
+.pest-guidance-card h3 {
+  font-size: 1.15rem;
+  line-height: 1.4;
+}
+
+.pest-guidance-card p {
+  color: var(--color-text-muted);
+  font-size: 0.95rem;
+  line-height: 1.8;
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+}
+
+/* Cross-module learning links */
+
+.pest-learning-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 32px;
+}
+
+.pest-education-note {
+  margin-top: 24px;
+  padding: 17px 20px;
+  color: var(--color-text-muted);
+  background: var(--color-surface-sage);
+  border-left: 4px solid var(--color-secondary);
+  border-radius: var(--radius-sm);
+  font-size: 0.875rem;
+  line-height: 1.7;
+}
+
+/* Responsive behavior */
+
+@media (max-width: 900px) {
+
+  .pest-overview-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+
+  .pest-overview-grid,
+  .pest-identification-grid,
+  .pest-guidance-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .pest-identification-card:first-child,
+  .pest-identification-card:last-child {
+    grid-column: auto;
+  }
+
+  .pest-learning-links .btn {
+    width: 100%;
+  }
+
+  .pest-detail-switcher a {
+    flex-basis: 100%;
+  }
+}

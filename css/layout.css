@@ -1,0 +1,204 @@
+/* RELEAF - SHARED APPLICATION LAYOUT */
+
+.app-container {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  min-height: 100vh;
+  min-height: 100svh;
+}
+
+#main-content {
+  flex: 1;
+  min-width: 0;
+  width: 100%;
+}
+
+#route-view {
+  width: 100%;
+  min-width: 0;
+}
+
+/* Both header tiers remain sticky together */
+
+.site-chrome {
+  position: sticky;
+  top: 0;
+  z-index: var(--z-header);
+  flex-shrink: 0;
+  background: var(--color-background);
+  box-shadow: var(--shadow-soft);
+}
+
+.site-header {
+  border-bottom: 1px solid var(--color-border);
+}
+
+.site-header__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: clamp(12px, 2vw, 32px);
+  width: min(100%, var(--layout-max-width));
+  min-height: var(--header-top-height);
+  margin-inline: auto;
+  padding: 10px var(--page-gutter);
+}
+
+/* Original RELEAF wordmark, visually cropped only */
+
+.site-brand {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.brand-wordmark {
+  display: block;
+  position: relative;
+  width: 160px;
+  height: 50px;
+  overflow: hidden;
+}
+
+.brand-wordmark img {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 100%;
+  max-width: none;
+  height: auto;
+  transform: translate(-50%, -50%) scale(2.2);
+}
+
+.top-navigation {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(10px, 1.5vw, 24px);
+}
+
+.site-header__actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+/* Secondary navigation */
+
+.site-navigation {
+  background: var(--color-background);
+  border-bottom: 2px solid var(--color-primary);
+}
+
+.site-navigation__inner {
+  display: flex;
+  align-items: center;
+  gap: clamp(16px, 3vw, 44px);
+  width: min(100%, var(--layout-max-width));
+  min-height: var(--header-sub-height);
+  margin-inline: auto;
+  padding: 3px var(--page-gutter);
+}
+
+.quick-reminder {
+  margin-left: auto;
+}
+
+/* Botanical footer */
+
+.site-footer {
+  flex-shrink: 0;
+  margin-top: auto;
+  background: var(--color-background);
+}
+
+.site-footer__body {
+  --color-focus: var(--color-focus-dark);
+  color: var(--color-text-light);
+  background: var(--color-footer);
+}
+
+.site-footer__inner {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr;
+  gap: clamp(24px, 5vw, 72px);
+  width: min(100%, var(--content-max-width));
+  margin-inline: auto;
+  padding: 32px var(--page-gutter) 48px;
+}
+
+.site-footer__brand {
+  display: grid;
+  align-content: start;
+  justify-items: start;
+  gap: 16px;
+}
+
+.footer-brand-plaque {
+  padding: 5px 16px;
+  background: var(--color-background);
+  border-radius: var(--radius-md);
+}
+
+.site-footer__tagline {
+  color: var(--color-text-muted-dark);
+  max-width: 37ch;
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
+.site-footer__column h2 {
+  margin-bottom: 16px;
+  color: var(--color-accent);
+  font-size: 0.82rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.site-footer__links {
+  display: grid;
+  gap: 3px;
+}
+
+.site-footer__links a {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--color-text-light);
+  font-size: 0.92rem;
+}
+
+.site-footer__links a:hover {
+  color: var(--color-accent);
+  text-decoration: underline;
+}
+
+.site-footer__bottom {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  width: min(100%, var(--content-max-width));
+  margin-inline: auto;
+  padding: 24px var(--page-gutter) 40px;
+  color: var(--color-text-muted-dark);
+  border-top: 1px solid rgba(248, 247, 239, 0.18);
+  font-size: 0.82rem;
+}
+
+.foliage-motion-button {
+  min-height: 44px;
+  padding: 8px 16px;
+  border: 1px solid var(--color-text-muted-dark);
+  border-radius: var(--radius-pill);
+  color: var(--color-text-light);
+  background: transparent;
+}
+
+.foliage-motion-button:hover {
+  color: var(--color-text-primary);
+  background: var(--color-accent);
+}

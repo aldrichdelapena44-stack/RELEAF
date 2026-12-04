@@ -1,0 +1,60 @@
+.shared-account-panel {
+    border-top: 4px solid var(--color-primary, #273628);
+}
+.shared-account-panel [hidden] { display: none !important; }
+.shared-account-panel > p { max-width: 68ch; }
+.shared-account-identity { font-weight: 700; }
+.shared-account-status {
+    padding: .8rem 1rem;
+    border-radius: .75rem;
+    background: #eef2e7;
+    color: #273628;
+}
+.shared-account-entry,
+.shared-account-linking { margin-block: 1.2rem; }
+.shared-account-form {
+    display: grid;
+    gap: 1rem;
+    max-width: 42rem;
+    margin-top: 1rem;
+}
+.shared-account-field { display: grid; gap: .35rem; }
+.shared-account-field label { font-weight: 650; }
+.shared-account-field input {
+    width: 100%;
+    min-height: 2.8rem;
+    padding: .65rem .8rem;
+    border: 1px solid #83917d;
+    border-radius: .55rem;
+    background: #fff;
+    color: #252d1e;
+    font: inherit;
+    box-sizing: border-box;
+}
+.shared-account-field input:focus-visible,
+.shared-account-panel button:focus-visible,
+.shared-account-consent input:focus-visible {
+    outline: 3px solid #48633e;
+    outline-offset: 3px;
+}
+.shared-account-hint { margin: .15rem 0 0; font-size: .9rem; line-height: 1.55; }
+.shared-account-actions { display: flex; flex-wrap: wrap; gap: .6rem; align-items: center; }
+.shared-account-actions button { min-height: 2.75rem; }
+.shared-account-actions [aria-pressed="true"] { box-shadow: 0 0 0 2px #48633e; }
+.shared-account-consent { display: flex; gap: .75rem; align-items: flex-start; margin-bottom: 1rem; line-height: 1.55; }
+.shared-account-consent input { flex: 0 0 auto; width: 1.2rem; height: 1.2rem; margin-top: .18rem; accent-color: #273628; }
+.shared-account-conflict {
+    padding: 1rem;
+    margin-top: .75rem;
+    border: 1px solid #83917d;
+    border-radius: .75rem;
+    background: #f8f7ef;
+    overflow-wrap: anywhere;
+}
+.shared-account-conflict h4 { margin: 0 0 .5rem; }
+.shared-account-conflict p { margin: .4rem 0; }
+.shared-account-conflict .shared-account-actions { margin-top: .8rem; }
+@media (max-width: 480px) {
+    .shared-account-actions { align-items: stretch; }
+    .shared-account-actions .btn { flex: 1 1 100%; }
+}

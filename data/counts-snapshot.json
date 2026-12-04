@@ -1,0 +1,4907 @@
+{
+  "schemaVersion": 1,
+  "sourceInventory": {
+    "javaFiles": 68,
+    "xmlFiles": 120,
+    "manifestActivities": 43,
+    "requiredActivities": 41,
+    "legacyActivities": [
+      "FaqDetailActivity",
+      "SeasonalPlantingActivity"
+    ]
+  },
+  "manifest": [
+    {
+      "name": "MenuActivity",
+      "androidName": ".info.MenuActivity",
+      "source": "java/com/example/releaf/info/MenuActivity.java",
+      "legacy": false,
+      "route": null
+    },
+    {
+      "name": "ProfileSetupActivity",
+      "androidName": ".activities.ProfileSetupActivity",
+      "source": "java/com/example/releaf/activities/ProfileSetupActivity.java",
+      "legacy": false,
+      "route": "#/profile/setup"
+    },
+    {
+      "name": "ProfileActivity",
+      "androidName": ".activities.ProfileActivity",
+      "source": "java/com/example/releaf/activities/ProfileActivity.java",
+      "legacy": false,
+      "route": "#/profile"
+    },
+    {
+      "name": "FaqDetailActivity",
+      "androidName": ".info.FaqDetailActivity",
+      "source": "java/com/example/releaf/info/FaqDetailActivity.java",
+      "legacy": true,
+      "route": null
+    },
+    {
+      "name": "FAQActivity",
+      "androidName": ".info.FAQActivity",
+      "source": "java/com/example/releaf/info/FAQActivity.java",
+      "legacy": false,
+      "route": "#/faq"
+    },
+    {
+      "name": "AboutActivity",
+      "androidName": ".info.AboutActivity",
+      "source": "java/com/example/releaf/info/AboutActivity.java",
+      "legacy": false,
+      "route": "#/about"
+    },
+    {
+      "name": "TermsActivity",
+      "androidName": ".info.TermsActivity",
+      "source": "java/com/example/releaf/info/TermsActivity.java",
+      "legacy": false,
+      "route": "#/terms"
+    },
+    {
+      "name": "CameraActivity",
+      "androidName": ".media.CameraActivity",
+      "source": "java/com/example/releaf/media/CameraActivity.java",
+      "legacy": false,
+      "route": "#/camera"
+    },
+    {
+      "name": "ImageActivity",
+      "androidName": ".media.ImageActivity",
+      "source": "java/com/example/releaf/media/ImageActivity.java",
+      "legacy": false,
+      "route": "#/gallery/photos"
+    },
+    {
+      "name": "VideoActivity",
+      "androidName": ".media.VideoActivity",
+      "source": "java/com/example/releaf/media/VideoActivity.java",
+      "legacy": false,
+      "route": "#/gallery/videos"
+    },
+    {
+      "name": "ImageViewerActivity",
+      "androidName": ".media.ImageViewerActivity",
+      "source": "java/com/example/releaf/media/ImageViewerActivity.java",
+      "legacy": false,
+      "route": "#/gallery/photos/:id"
+    },
+    {
+      "name": "VideoViewerActivity",
+      "androidName": ".media.VideoViewerActivity",
+      "source": "java/com/example/releaf/media/VideoViewerActivity.java",
+      "legacy": false,
+      "route": "#/gallery/videos/:id"
+    },
+    {
+      "name": "NotificationActivity",
+      "androidName": ".media.NotificationActivity",
+      "source": "java/com/example/releaf/media/NotificationActivity.java",
+      "legacy": false,
+      "route": "#/notifications"
+    },
+    {
+      "name": "PestTechniquesActivity",
+      "androidName": ".pest.PestTechniquesActivity",
+      "source": "java/com/example/releaf/pest/PestTechniquesActivity.java",
+      "legacy": false,
+      "route": "#/pests/techniques"
+    },
+    {
+      "name": "PestDetailActivity",
+      "androidName": ".pest.PestDetailActivity",
+      "source": "java/com/example/releaf/pest/PestDetailActivity.java",
+      "legacy": false,
+      "route": "#/pests/details/:id"
+    },
+    {
+      "name": "PestPreventionActivity",
+      "androidName": ".pest.PestPreventionActivity",
+      "source": "java/com/example/releaf/pest/PestPreventionActivity.java",
+      "legacy": false,
+      "route": "#/pests/prevention"
+    },
+    {
+      "name": "PestCausesActivity",
+      "androidName": ".pest.PestCausesActivity",
+      "source": "java/com/example/releaf/pest/PestCausesActivity.java",
+      "legacy": false,
+      "route": "#/pests/causes"
+    },
+    {
+      "name": "PestCharacteristicsActivity",
+      "androidName": ".pest.PestCharacteristicsActivity",
+      "source": "java/com/example/releaf/pest/PestCharacteristicsActivity.java",
+      "legacy": false,
+      "route": "#/pests/characteristics"
+    },
+    {
+      "name": "PestIdentificationActivity",
+      "androidName": ".pest.PestIdentificationActivity",
+      "source": "java/com/example/releaf/pest/PestIdentificationActivity.java",
+      "legacy": false,
+      "route": "#/pests/identification"
+    },
+    {
+      "name": "CommonPestsActivity",
+      "androidName": ".pest.CommonPestsActivity",
+      "source": "java/com/example/releaf/pest/CommonPestsActivity.java",
+      "legacy": false,
+      "route": "#/pests/common"
+    },
+    {
+      "name": "PestControlActivity",
+      "androidName": ".pest.PestControlActivity",
+      "source": "java/com/example/releaf/pest/PestControlActivity.java",
+      "legacy": false,
+      "route": "#/pests"
+    },
+    {
+      "name": "SoilRequirementsActivity",
+      "androidName": ".plantation.SoilRequirementsActivity",
+      "source": "java/com/example/releaf/plantation/SoilRequirementsActivity.java",
+      "legacy": false,
+      "route": "#/plantation/soil"
+    },
+    {
+      "name": "SoilDetailActivity",
+      "androidName": ".plantation.SoilDetailActivity",
+      "source": "java/com/example/releaf/plantation/SoilDetailActivity.java",
+      "legacy": false,
+      "route": "#/plantation/soil/:topic"
+    },
+    {
+      "name": "PlantDetailActivity",
+      "androidName": ".plantation.PlantDetailActivity",
+      "source": "java/com/example/releaf/plantation/PlantDetailActivity.java",
+      "legacy": false,
+      "route": "#/plantation/plants/:id"
+    },
+    {
+      "name": "PlantCareDetailActivity",
+      "androidName": ".plantation.PlantCareDetailActivity",
+      "source": "java/com/example/releaf/plantation/PlantCareDetailActivity.java",
+      "legacy": false,
+      "route": "#/plantation/care/:id"
+    },
+    {
+      "name": "SeasonDetailActivity",
+      "androidName": ".plantation.SeasonDetailActivity",
+      "source": "java/com/example/releaf/plantation/SeasonDetailActivity.java",
+      "legacy": false,
+      "route": "#/plantation/seasons/:id"
+    },
+    {
+      "name": "SeasonalPlantingActivity",
+      "androidName": ".plantation.SeasonalPlantingActivity",
+      "source": "java/com/example/releaf/plantation/SeasonalPlantingActivity.java",
+      "legacy": true,
+      "route": null
+    },
+    {
+      "name": "PlantCareActivity",
+      "androidName": ".plantation.PlantCareActivity",
+      "source": "java/com/example/releaf/plantation/PlantCareActivity.java",
+      "legacy": false,
+      "route": "#/plantation/care"
+    },
+    {
+      "name": "PlantInformationActivity",
+      "androidName": ".plantation.PlantInformationActivity",
+      "source": "java/com/example/releaf/plantation/PlantInformationActivity.java",
+      "legacy": false,
+      "route": "#/plantation/plants"
+    },
+    {
+      "name": "RecommendedPlantsActivity",
+      "androidName": ".plantation.RecommendedPlantsActivity",
+      "source": "java/com/example/releaf/plantation/RecommendedPlantsActivity.java",
+      "legacy": false,
+      "route": "#/plantation/recommended"
+    },
+    {
+      "name": "SeasonalPlantingGuideActivity",
+      "androidName": ".plantation.SeasonalPlantingGuideActivity",
+      "source": "java/com/example/releaf/plantation/SeasonalPlantingGuideActivity.java",
+      "legacy": false,
+      "route": "#/plantation/seasons"
+    },
+    {
+      "name": "PlantationManagementActivity",
+      "androidName": ".plantation.PlantationManagementActivity",
+      "source": "java/com/example/releaf/plantation/PlantationManagementActivity.java",
+      "legacy": false,
+      "route": "#/plantation"
+    },
+    {
+      "name": "RecyclingTipsActivity",
+      "androidName": ".waste.RecyclingTipsActivity",
+      "source": "java/com/example/releaf/waste/RecyclingTipsActivity.java",
+      "legacy": false,
+      "route": "#/waste/recycling-tips"
+    },
+    {
+      "name": "RecyclingConceptsActivity",
+      "androidName": ".waste.RecyclingConceptsActivity",
+      "source": "java/com/example/releaf/waste/RecyclingConceptsActivity.java",
+      "legacy": false,
+      "route": "#/waste/recycling-concepts"
+    },
+    {
+      "name": "RecyclableMaterialsActivity",
+      "androidName": ".waste.RecyclableMaterialsActivity",
+      "source": "java/com/example/releaf/waste/RecyclableMaterialsActivity.java",
+      "legacy": false,
+      "route": "#/waste/materials"
+    },
+    {
+      "name": "WasteSegregationActivity",
+      "androidName": ".waste.WasteSegregationActivity",
+      "source": "java/com/example/releaf/waste/WasteSegregationActivity.java",
+      "legacy": false,
+      "route": "#/waste/segregation"
+    },
+    {
+      "name": "BiodegradableActivity",
+      "androidName": ".waste.BiodegradableActivity",
+      "source": "java/com/example/releaf/waste/BiodegradableActivity.java",
+      "legacy": false,
+      "route": "#/waste/classification/biodegradable"
+    },
+    {
+      "name": "NonBiodegradableActivity",
+      "androidName": ".waste.NonBiodegradableActivity",
+      "source": "java/com/example/releaf/waste/NonBiodegradableActivity.java",
+      "legacy": false,
+      "route": "#/waste/classification/non-biodegradable"
+    },
+    {
+      "name": "RecyclableActivity",
+      "androidName": ".waste.RecyclableActivity",
+      "source": "java/com/example/releaf/waste/RecyclableActivity.java",
+      "legacy": false,
+      "route": "#/waste/classification/recyclable"
+    },
+    {
+      "name": "WasteClassificationActivity",
+      "androidName": ".waste.WasteClassificationActivity",
+      "source": "java/com/example/releaf/waste/WasteClassificationActivity.java",
+      "legacy": false,
+      "route": "#/waste/classification"
+    },
+    {
+      "name": "WasteManagementActivity",
+      "androidName": ".waste.WasteManagementActivity",
+      "source": "java/com/example/releaf/waste/WasteManagementActivity.java",
+      "legacy": false,
+      "route": "#/waste"
+    },
+    {
+      "name": "HomeActivity",
+      "androidName": ".activities.HomeActivity",
+      "source": "java/com/example/releaf/activities/HomeActivity.java",
+      "legacy": false,
+      "route": "#/home"
+    },
+    {
+      "name": "MainActivity",
+      "androidName": ".MainActivity",
+      "source": "java/com/example/releaf/MainActivity.java",
+      "legacy": false,
+      "route": "#/welcome"
+    }
+  ],
+  "sourceQuirks": {
+    "recommendedPlants": {
+      "source": "java/com/example/releaf/plantation/RecommendedPlantsActivity.java",
+      "repeatedPlantIds": [
+        {
+          "id": "lettuce",
+          "count": 2
+        }
+      ],
+      "omittedRepositoryPlantIds": [
+        "mustard_greens"
+      ]
+    },
+    "seasonalGuide": {
+      "source": "java/com/example/releaf/plantation/SeasonDetailActivity.java",
+      "cropEntriesOpenDetail": false
+    }
+  },
+  "contactVisibility": {
+    "allowedToRender": false
+  },
+  "assetAudit": {
+    "physicalImageFiles": 196,
+    "imageFiles": [
+      "res/drawable/aluminum.png",
+      "res/drawable/animal_waste.png",
+      "res/drawable/batteries.png",
+      "res/drawable/cardboard_boxes.png",
+      "res/drawable/cardboard.png",
+      "res/drawable/ceramics.png",
+      "res/drawable/chatgpt_image_reference.png",
+      "res/drawable/coffee_grounds.png",
+      "res/drawable/cotton_fabrics.png",
+      "res/drawable/drainage.png",
+      "res/drawable/egg_shells.png",
+      "res/drawable/electronics.png",
+      "res/drawable/green_bird_transparent.png",
+      "res/drawable/magazines.png",
+      "res/drawable/paper_products.png",
+      "res/drawable/plant_border_design.png",
+      "res/drawable/quote_1.png",
+      "res/drawable/quote_2.png",
+      "res/drawable/quote_3.png",
+      "res/drawable/quote_4.png",
+      "res/drawable/releaf_logo2.png",
+      "res/drawable/rubber.png",
+      "res/drawable/soil_loam.png",
+      "res/drawable/soil_nutrients.png",
+      "res/drawable/soil_ph2.png",
+      "res/drawable/soil_preparation_tips.png",
+      "res/drawable/steel_cans.png",
+      "res/drawable/synthetic_fabrics.png",
+      "res/drawable/treated_wood.png",
+      "res/drawable/wood.png",
+      "res/drawable-hdpi/plant_border_design.png",
+      "res/drawable-mdpi/plant_border_design.png",
+      "res/drawable-nodpi/card_1.png",
+      "res/drawable-nodpi/card_2.png",
+      "res/drawable-nodpi/card_3.png",
+      "res/drawable-nodpi/card_4.png",
+      "res/drawable-nodpi/guide_cardboard.png",
+      "res/drawable-nodpi/guide_glass.png",
+      "res/drawable-nodpi/guide_metal.png",
+      "res/drawable-nodpi/guide_paper.png",
+      "res/drawable-nodpi/home_banner_card_1.png",
+      "res/drawable-nodpi/home_banner_card_2.png",
+      "res/drawable-nodpi/home_banner_card_3.png",
+      "res/drawable-nodpi/home_banner_card_4.png",
+      "res/drawable-nodpi/home_banner.png",
+      "res/drawable-nodpi/home_pest_icon.png",
+      "res/drawable-nodpi/home_plant_icon.png",
+      "res/drawable-nodpi/home_waste_icon.png",
+      "res/drawable-nodpi/ic_greeting_bird.png",
+      "res/drawable-nodpi/ic_launcher_mark.png",
+      "res/drawable-nodpi/icon_about_emoji.png",
+      "res/drawable-nodpi/icon_broom_emoji.png",
+      "res/drawable-nodpi/icon_can_emoji.png",
+      "res/drawable-nodpi/icon_cardboard_emoji.png",
+      "res/drawable-nodpi/icon_carton_emoji.png",
+      "res/drawable-nodpi/icon_caterpillar_emoji.png",
+      "res/drawable-nodpi/icon_envelope_emoji.png",
+      "res/drawable-nodpi/icon_exit_emoji.png",
+      "res/drawable-nodpi/icon_falling_leaves_emoji.png",
+      "res/drawable-nodpi/icon_faq_emoji.png",
+      "res/drawable-nodpi/icon_gallery_emoji.png",
+      "res/drawable-nodpi/icon_glass_bottle_emoji.png",
+      "res/drawable-nodpi/icon_glass_container_emoji.png",
+      "res/drawable-nodpi/icon_glass_jar_emoji.png",
+      "res/drawable-nodpi/icon_home_emoji.png",
+      "res/drawable-nodpi/icon_ladybug_emoji.png",
+      "res/drawable-nodpi/icon_leaf_branch_emoji.png",
+      "res/drawable-nodpi/icon_magazine_emoji.png",
+      "res/drawable-nodpi/icon_newspaper_emoji.png",
+      "res/drawable-nodpi/icon_notification_emoji.png",
+      "res/drawable-nodpi/icon_paper_emoji.png",
+      "res/drawable-nodpi/icon_recycle_emoji.png",
+      "res/drawable-nodpi/icon_scissors_emoji.png",
+      "res/drawable-nodpi/icon_search_emoji.png",
+      "res/drawable-nodpi/icon_soap_emoji.png",
+      "res/drawable-nodpi/icon_sprout_emoji.png",
+      "res/drawable-nodpi/icon_terms_emoji.png",
+      "res/drawable-nodpi/icon_water_drop_emoji.png",
+      "res/drawable-nodpi/overview_common_pests_icon.png",
+      "res/drawable-nodpi/overview_pest_causes_icon.png",
+      "res/drawable-nodpi/overview_pest_characteristics_icon.png",
+      "res/drawable-nodpi/overview_pest_prevention_icon.png",
+      "res/drawable-nodpi/overview_pest_techniques_icon.png",
+      "res/drawable-nodpi/overview_plant_care_icon.png",
+      "res/drawable-nodpi/overview_plant_information_icon.png",
+      "res/drawable-nodpi/overview_recommended_plants_icon.png",
+      "res/drawable-nodpi/overview_recyclable_materials_icon.png",
+      "res/drawable-nodpi/overview_recycling_concepts_icon.png",
+      "res/drawable-nodpi/overview_recycling_tips_icon.png",
+      "res/drawable-nodpi/overview_seasonal_planting_icon.png",
+      "res/drawable-nodpi/overview_soil_requirements_icon.png",
+      "res/drawable-nodpi/overview_waste_classification_icon.png",
+      "res/drawable-nodpi/overview_waste_segregation_icon.png",
+      "res/drawable-nodpi/pest_aphids.png",
+      "res/drawable-nodpi/pest_armyworms.png",
+      "res/drawable-nodpi/pest_bean_weevil.png",
+      "res/drawable-nodpi/pest_brown_planthopper.png",
+      "res/drawable-nodpi/pest_cabbage_looper.png",
+      "res/drawable-nodpi/pest_caterpillars.png",
+      "res/drawable-nodpi/pest_citrus_leafminer.png",
+      "res/drawable-nodpi/pest_corn_borer.png",
+      "res/drawable-nodpi/pest_corn_earworm.png",
+      "res/drawable-nodpi/pest_cucumber_beetles.png",
+      "res/drawable-nodpi/pest_cutworms.png",
+      "res/drawable-nodpi/pest_diamondback_moth.png",
+      "res/drawable-nodpi/pest_eggplant_shoot_fruit_borer.png",
+      "res/drawable-nodpi/pest_fall_armyworm.png",
+      "res/drawable-nodpi/pest_flea_beetles.png",
+      "res/drawable-nodpi/pest_fruit_flies.png",
+      "res/drawable-nodpi/pest_leafminers.png",
+      "res/drawable-nodpi/pest_mealybugs.png",
+      "res/drawable-nodpi/pest_melon_fruit_fly.png",
+      "res/drawable-nodpi/pest_potato_tuber_moth.png",
+      "res/drawable-nodpi/pest_psyllids.png",
+      "res/drawable-nodpi/pest_rice_black_bug.png",
+      "res/drawable-nodpi/pest_rice_hispa.png",
+      "res/drawable-nodpi/pest_rice_leaf_folder.png",
+      "res/drawable-nodpi/pest_rice_stem_borer.png",
+      "res/drawable-nodpi/pest_root_knot_nematodes.png",
+      "res/drawable-nodpi/pest_scale_insects.png",
+      "res/drawable-nodpi/pest_snails.png",
+      "res/drawable-nodpi/pest_spider_mites.png",
+      "res/drawable-nodpi/pest_squash_bug.png",
+      "res/drawable-nodpi/pest_stink_bugs.png",
+      "res/drawable-nodpi/pest_thrips.png",
+      "res/drawable-nodpi/pest_tomato_hornworm.png",
+      "res/drawable-nodpi/pest_whiteflies.png",
+      "res/drawable-nodpi/plant_alugbati.png",
+      "res/drawable-nodpi/plant_bell_pepper.png",
+      "res/drawable-nodpi/plant_bitter_gourd.png",
+      "res/drawable-nodpi/plant_bottle_gourd.png",
+      "res/drawable-nodpi/plant_broccoli.png",
+      "res/drawable-nodpi/plant_cabbage.png",
+      "res/drawable-nodpi/plant_carrot.png",
+      "res/drawable-nodpi/plant_cauliflower.png",
+      "res/drawable-nodpi/plant_celery.png",
+      "res/drawable-nodpi/plant_chili_pepper.png",
+      "res/drawable-nodpi/plant_chinese_cabbage.png",
+      "res/drawable-nodpi/plant_corn.png",
+      "res/drawable-nodpi/plant_cucumber.png",
+      "res/drawable-nodpi/plant_eggplant.png",
+      "res/drawable-nodpi/plant_kangkong.png",
+      "res/drawable-nodpi/plant_lettuce.png",
+      "res/drawable-nodpi/plant_mustard_greens.png",
+      "res/drawable-nodpi/plant_okra.png",
+      "res/drawable-nodpi/plant_peanut.png",
+      "res/drawable-nodpi/plant_pechay.png",
+      "res/drawable-nodpi/plant_potato.png",
+      "res/drawable-nodpi/plant_radish.png",
+      "res/drawable-nodpi/plant_rice.png",
+      "res/drawable-nodpi/plant_ridge_gourd.png",
+      "res/drawable-nodpi/plant_snow_pea.png",
+      "res/drawable-nodpi/plant_squash.png",
+      "res/drawable-nodpi/plant_string_beans.png",
+      "res/drawable-nodpi/plant_sweet_potato.png",
+      "res/drawable-nodpi/plant_taro.png",
+      "res/drawable-nodpi/plant_tomato.png",
+      "res/drawable-nodpi/practice_prepare.png",
+      "res/drawable-nodpi/practice_recycle.png",
+      "res/drawable-nodpi/practice_reuse.png",
+      "res/drawable-nodpi/practice_separate.png",
+      "res/drawable-nodpi/recycle_standard.png",
+      "res/drawable-nodpi/releaf_launch_reference.png",
+      "res/drawable-nodpi/releaf_logo_mark.png",
+      "res/drawable-nodpi/releaf_logo_wordmark.png",
+      "res/drawable-nodpi/releaf_logo2_splash_icon.png",
+      "res/drawable-nodpi/releaf_splash_icon.png",
+      "res/drawable-nodpi/season_cool_icon.png",
+      "res/drawable-nodpi/season_cool.png",
+      "res/drawable-nodpi/season_dry_icon.png",
+      "res/drawable-nodpi/season_dry.png",
+      "res/drawable-nodpi/season_rainy_icon.png",
+      "res/drawable-nodpi/season_rainy.png",
+      "res/drawable-nodpi/soil_drainage.png",
+      "res/drawable-nodpi/soil_loam.png",
+      "res/drawable-nodpi/soil_nutrients.png",
+      "res/drawable-nodpi/soil_ph.png",
+      "res/drawable-nodpi/soil_preparation.png",
+      "res/drawable-nodpi/splash_bottom_art.png",
+      "res/drawable-nodpi/waste_biodegradable.png",
+      "res/drawable-nodpi/waste_cans.png",
+      "res/drawable-nodpi/waste_food_scraps.png",
+      "res/drawable-nodpi/waste_glass.png",
+      "res/drawable-nodpi/waste_leaves.png",
+      "res/drawable-nodpi/waste_metal.png",
+      "res/drawable-nodpi/waste_non_biodegradable.png",
+      "res/drawable-nodpi/waste_other_plastics.png",
+      "res/drawable-nodpi/waste_paper.png",
+      "res/drawable-nodpi/waste_plant_materials.png",
+      "res/drawable-nodpi/waste_plastic_bottles.png",
+      "res/drawable-nodpi/waste_recyclable.png",
+      "res/drawable-nodpi/waste_selected_plastics.png",
+      "res/drawable-xhdpi/plant_border_design.png",
+      "res/drawable-xxhdpi/plant_border_design.png",
+      "res/drawable-xxxhdpi/ic_launcher_mark.png",
+      "res/drawable-xxxhdpi/plant_border_design.png"
+    ],
+    "distinctReferencedResources": 193,
+    "unresolvedResources": [
+      {
+        "drawable": "releaf_logo",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [],
+        "image": null,
+        "disposition": "unresolved",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/activities/HomeActivity.java",
+            "line": 216
+          },
+          {
+            "source": "java/com/example/releaf/activities/ProfileSetupActivity.java",
+            "line": 244
+          },
+          {
+            "source": "res/drawable/ic_launcher_foreground.xml",
+            "line": 13
+          },
+          {
+            "source": "res/drawable/ic_launcher_icon_green.xml",
+            "line": 17
+          },
+          {
+            "source": "res/drawable/launcher_icon_green.xml",
+            "line": 13
+          },
+          {
+            "source": "res/layout/activity_get_started.xml",
+            "line": 23
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "drawable": "aluminum",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable/aluminum.png"
+        ],
+        "image": "img/waste/aluminum.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/waste/RecyclableActivity.java",
+            "line": 29
+          }
+        ]
+      },
+      {
+        "drawable": "animal_waste",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable/animal_waste.png"
+        ],
+        "image": "img/waste/animal_waste.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/waste/BiodegradableActivity.java",
+            "line": 38
+          }
+        ]
+      },
+      {
+        "drawable": "batteries",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable/batteries.png"
+        ],
+        "image": "img/waste/batteries.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/waste/NonBiodegradableActivity.java",
+            "line": 29
+          }
+        ]
+      },
+      {
+        "drawable": "bg_back_button",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable/bg_back_button.xml"
+        ],
+        "image": null,
+        "disposition": "adapt-to-existing-css-tokens",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/ui/ReleafBaseActivity.java",
+            "line": 200
+          },
+          {
+            "source": "res/layout/activity_pest_identification.xml",
+            "line": 31
+          },
+          {
+            "source": "res/layout/activity_terms.xml",
+            "line": 29
+          }
+        ]
+      },
+      {
+        "drawable": "bg_dark_panel",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable/bg_dark_panel.xml"
+        ],
+        "image": null,
+        "disposition": "adapt-to-existing-css-tokens",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/info/MenuActivity.java",
+            "line": 231
+          },
+          {
+            "source": "java/com/example/releaf/ui/ReleafBaseActivity.java",
+            "line": 771
+          },
+          {
+            "source": "java/com/example/releaf/ui/ReleafBaseActivity.java",
+            "line": 795
+          }
+        ]
+      },
+      {
+        "drawable": "bg_faq_answer",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable/bg_faq_answer.xml"
+        ],
+        "image": null,
+        "disposition": "adapt-to-existing-css-tokens",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/info/FAQActivity.java",
+            "line": 301
+          }
+        ]
+      },
+      {
+        "drawable": "bg_faq_expand",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable/bg_faq_expand.xml"
+        ],
+        "image": null,
+        "disposition": "adapt-to-existing-css-tokens",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/info/FAQActivity.java",
+            "line": 273
+          }
+        ]
+      },
+      {
+        "drawable": "bg_get_started_arrow",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable/bg_get_started_arrow.xml"
+        ],
+        "image": null,
+        "disposition": "adapt-to-existing-css-tokens",
+        "usedBy": [
+          {
+            "source": "res/layout/activity_main.xml",
+            "line": 67
+          }
+        ]
+      },
+      {
+        "drawable": "bg_green_button",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable/bg_green_button.xml"
+        ],
+        "image": null,
+        "disposition": "adapt-to-existing-css-tokens",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/activities/ProfileActivity.java",
+            "line": 507
+          },
+          {
+            "source": "java/com/example/releaf/activities/ProfileSetupActivity.java",
+            "line": 424
+          },
+          {
+            "source": "java/com/example/releaf/media/ImageActivity.java",
+            "line": 89
+          },
+          {
+            "source": "java/com/example/releaf/media/NotificationActivity.java",
+            "line": 89
+          },
+          {
+            "source": "java/com/example/releaf/media/VideoActivity.java",
+            "line": 139
+          },
+          {
+            "source": "java/com/example/releaf/plantation/PlantDetailActivity.java",
+            "line": 112
+          },
+          {
+            "source": "java/com/example/releaf/plantation/SeasonDetailActivity.java",
+            "line": 29
+          },
+          {
+            "source": "java/com/example/releaf/plantation/SeasonPickerBaseActivity.java",
+            "line": 43
+          },
+          {
+            "source": "java/com/example/releaf/ui/ReleafBaseActivity.java",
+            "line": 406
+          },
+          {
+            "source": "java/com/example/releaf/ui/ReleafBaseActivity.java",
+            "line": 711
+          },
+          {
+            "source": "java/com/example/releaf/waste/WasteClassificationActivity.java",
+            "line": 44
+          },
+          {
+            "source": "java/com/example/releaf/waste/WasteSegregationActivity.java",
+            "line": 53
+          },
+          {
+            "source": "res/layout/activity_get_started.xml",
+            "line": 52
+          },
+          {
+            "source": "res/layout/activity_home.xml",
+            "line": 98
+          },
+          {
+            "source": "res/layout/activity_home.xml",
+            "line": 109
+          },
+          {
+            "source": "res/layout/activity_home.xml",
+            "line": 120
+          },
+          {
+            "source": "res/layout/activity_home.xml",
+            "line": 132
+          },
+          {
+            "source": "res/layout/activity_image.xml",
+            "line": 85
+          },
+          {
+            "source": "res/layout/activity_image.xml",
+            "line": 96
+          },
+          {
+            "source": "res/layout/activity_image.xml",
+            "line": 107
+          },
+          {
+            "source": "res/layout/activity_image.xml",
+            "line": 119
+          },
+          {
+            "source": "res/layout/activity_main.xml",
+            "line": 48
+          },
+          {
+            "source": "res/layout/activity_notification.xml",
+            "line": 83
+          },
+          {
+            "source": "res/layout/activity_notification.xml",
+            "line": 94
+          },
+          {
+            "source": "res/layout/activity_notification.xml",
+            "line": 105
+          },
+          {
+            "source": "res/layout/activity_notification.xml",
+            "line": 117
+          },
+          {
+            "source": "res/layout/activity_video.xml",
+            "line": 85
+          },
+          {
+            "source": "res/layout/activity_video.xml",
+            "line": 96
+          },
+          {
+            "source": "res/layout/activity_video.xml",
+            "line": 107
+          },
+          {
+            "source": "res/layout/activity_video.xml",
+            "line": 119
+          }
+        ]
+      },
+      {
+        "drawable": "bg_green_card",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable/bg_green_card.xml"
+        ],
+        "image": null,
+        "disposition": "adapt-to-existing-css-tokens",
+        "usedBy": [
+          {
+            "source": "res/layout/activity_common_pests.xml",
+            "line": 413
+          },
+          {
+            "source": "res/layout/activity_pest_causes.xml",
+            "line": 439
+          },
+          {
+            "source": "res/layout/activity_pest_characteristics.xml",
+            "line": 459
+          },
+          {
+            "source": "res/layout/activity_pest_identification.xml",
+            "line": 407
+          },
+          {
+            "source": "res/layout/activity_pest_prevention.xml",
+            "line": 451
+          },
+          {
+            "source": "res/layout/activity_pest_techniques.xml",
+            "line": 525
+          },
+          {
+            "source": "res/layout/activity_plant_care.xml",
+            "line": 385
+          },
+          {
+            "source": "res/layout/activity_plant_information.xml",
+            "line": 353
+          },
+          {
+            "source": "res/layout/activity_recommended_plants.xml",
+            "line": 395
+          },
+          {
+            "source": "res/layout/activity_recyclable_materials.xml",
+            "line": 150
+          },
+          {
+            "source": "res/layout/activity_recyclable.xml",
+            "line": 150
+          },
+          {
+            "source": "res/layout/activity_seasonal_planting_guide.xml",
+            "line": 265
+          },
+          {
+            "source": "res/layout/activity_seasonal_planting.xml",
+            "line": 178
+          },
+          {
+            "source": "res/layout/activity_soil_requirements.xml",
+            "line": 347
+          }
+        ]
+      },
+      {
+        "drawable": "bg_home_card",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable/bg_home_card.xml"
+        ],
+        "image": null,
+        "disposition": "adapt-to-existing-css-tokens",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/activities/HomeActivity.java",
+            "line": 490
+          }
+        ]
+      },
+      {
+        "drawable": "bg_home_nav_item",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable/bg_home_nav_item.xml"
+        ],
+        "image": null,
+        "disposition": "adapt-to-existing-css-tokens",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/ui/ReleafBaseActivity.java",
+            "line": 608
+          }
+        ]
+      },
+      {
+        "drawable": "bg_home_navigation",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable/bg_home_navigation.xml"
+        ],
+        "image": null,
+        "disposition": "adapt-to-existing-css-tokens",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/ui/ReleafBaseActivity.java",
+            "line": 527
+          }
+        ]
+      },
+      {
+        "drawable": "bg_home_search",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable/bg_home_search.xml"
+        ],
+        "image": null,
+        "disposition": "adapt-to-existing-css-tokens",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/activities/HomeActivity.java",
+            "line": 274
+          }
+        ]
+      },
+      {
+        "drawable": "bg_home_shortcut",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable/bg_home_shortcut.xml"
+        ],
+        "image": null,
+        "disposition": "adapt-to-existing-css-tokens",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/activities/HomeActivity.java",
+            "line": 336
+          }
+        ]
+      },
+      {
+        "drawable": "bg_menu_close",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable/bg_menu_close.xml"
+        ],
+        "image": null,
+        "disposition": "adapt-to-existing-css-tokens",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/info/MenuActivity.java",
+            "line": 90
+          },
+          {
+            "source": "java/com/example/releaf/ui/ReleafBaseActivity.java",
+            "line": 286
+          }
+        ]
+      },
+      {
+        "drawable": "bg_menu_panel",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable/bg_menu_panel.xml"
+        ],
+        "image": null,
+        "disposition": "adapt-to-existing-css-tokens",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/info/MenuActivity.java",
+            "line": 49
+          },
+          {
+            "source": "java/com/example/releaf/ui/ReleafBaseActivity.java",
+            "line": 249
+          }
+        ]
+      },
+      {
+        "drawable": "bg_menu_pill",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable/bg_menu_pill.xml"
+        ],
+        "image": null,
+        "disposition": "adapt-to-existing-css-tokens",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/info/MenuActivity.java",
+            "line": 199
+          },
+          {
+            "source": "java/com/example/releaf/info/MenuActivity.java",
+            "line": 217
+          },
+          {
+            "source": "java/com/example/releaf/ui/ReleafBaseActivity.java",
+            "line": 349
+          },
+          {
+            "source": "java/com/example/releaf/ui/ReleafBaseActivity.java",
+            "line": 368
+          }
+        ]
+      },
+      {
+        "drawable": "bg_menu_shadow",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable/bg_menu_shadow.xml"
+        ],
+        "image": null,
+        "disposition": "adapt-to-existing-css-tokens",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/info/MenuActivity.java",
+            "line": 59
+          }
+        ]
+      },
+      {
+        "drawable": "bg_nav_button",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable/bg_nav_button.xml"
+        ],
+        "image": null,
+        "disposition": "adapt-to-existing-css-tokens",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/ui/ReleafBaseActivity.java",
+            "line": 908
+          }
+        ]
+      },
+      {
+        "drawable": "bg_overview_card",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable/bg_overview_card.xml"
+        ],
+        "image": null,
+        "disposition": "adapt-to-existing-css-tokens",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/ui/ReleafBaseActivity.java",
+            "line": 484
+          }
+        ]
+      },
+      {
+        "drawable": "bg_releaf_gradient",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable/bg_releaf_gradient.xml"
+        ],
+        "image": null,
+        "disposition": "adapt-to-existing-css-tokens",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/activities/HomeActivity.java",
+            "line": 58
+          },
+          {
+            "source": "java/com/example/releaf/activities/ProfileSetupActivity.java",
+            "line": 167
+          },
+          {
+            "source": "java/com/example/releaf/activities/ProfileSetupActivity.java",
+            "line": 213
+          },
+          {
+            "source": "java/com/example/releaf/ui/ReleafBaseActivity.java",
+            "line": 102
+          },
+          {
+            "source": "java/com/example/releaf/ui/ReleafBaseActivity.java",
+            "line": 139
+          },
+          {
+            "source": "res/layout/activity_about.xml",
+            "line": 5
+          },
+          {
+            "source": "res/layout/activity_biodegradable.xml",
+            "line": 6
+          },
+          {
+            "source": "res/layout/activity_common_pests.xml",
+            "line": 6
+          },
+          {
+            "source": "res/layout/activity_faq.xml",
+            "line": 5
+          },
+          {
+            "source": "res/layout/activity_get_started.xml",
+            "line": 6
+          },
+          {
+            "source": "res/layout/activity_home.xml",
+            "line": 6
+          },
+          {
+            "source": "res/layout/activity_image.xml",
+            "line": 6
+          },
+          {
+            "source": "res/layout/activity_main.xml",
+            "line": 7
+          },
+          {
+            "source": "res/layout/activity_non_biodegradable.xml",
+            "line": 6
+          },
+          {
+            "source": "res/layout/activity_notification.xml",
+            "line": 6
+          },
+          {
+            "source": "res/layout/activity_pest_causes.xml",
+            "line": 6
+          },
+          {
+            "source": "res/layout/activity_pest_characteristics.xml",
+            "line": 6
+          },
+          {
+            "source": "res/layout/activity_pest_control.xml",
+            "line": 6
+          },
+          {
+            "source": "res/layout/activity_pest_identification.xml",
+            "line": 6
+          },
+          {
+            "source": "res/layout/activity_pest_prevention.xml",
+            "line": 6
+          },
+          {
+            "source": "res/layout/activity_pest_techniques.xml",
+            "line": 6
+          },
+          {
+            "source": "res/layout/activity_plant_care.xml",
+            "line": 6
+          },
+          {
+            "source": "res/layout/activity_plant_information.xml",
+            "line": 6
+          },
+          {
+            "source": "res/layout/activity_plantation_management.xml",
+            "line": 6
+          },
+          {
+            "source": "res/layout/activity_recommended_plants.xml",
+            "line": 6
+          },
+          {
+            "source": "res/layout/activity_recyclable_materials.xml",
+            "line": 6
+          },
+          {
+            "source": "res/layout/activity_recyclable.xml",
+            "line": 6
+          },
+          {
+            "source": "res/layout/activity_recycling_concepts.xml",
+            "line": 6
+          },
+          {
+            "source": "res/layout/activity_recycling_tips.xml",
+            "line": 6
+          },
+          {
+            "source": "res/layout/activity_seasonal_planting_guide.xml",
+            "line": 6
+          },
+          {
+            "source": "res/layout/activity_seasonal_planting.xml",
+            "line": 6
+          },
+          {
+            "source": "res/layout/activity_soil_requirements.xml",
+            "line": 6
+          },
+          {
+            "source": "res/layout/activity_terms.xml",
+            "line": 5
+          },
+          {
+            "source": "res/layout/activity_video.xml",
+            "line": 6
+          },
+          {
+            "source": "res/layout/activity_waste_classification.xml",
+            "line": 6
+          },
+          {
+            "source": "res/layout/activity_waste_management.xml",
+            "line": 6
+          },
+          {
+            "source": "res/layout/activity_waste_segregation.xml",
+            "line": 6
+          },
+          {
+            "source": "res/values/themes.xml",
+            "line": 12
+          },
+          {
+            "source": "res/values-night/themes.xml",
+            "line": 12
+          }
+        ]
+      },
+      {
+        "drawable": "bg_search",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable/bg_search.xml"
+        ],
+        "image": null,
+        "disposition": "adapt-to-existing-css-tokens",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/activities/ProfileSetupActivity.java",
+            "line": 363
+          },
+          {
+            "source": "java/com/example/releaf/ui/ReleafBaseActivity.java",
+            "line": 842
+          }
+        ]
+      },
+      {
+        "drawable": "bg_search_result",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable/bg_search_result.xml"
+        ],
+        "image": null,
+        "disposition": "adapt-to-existing-css-tokens",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/ui/LiveSearchController.java",
+            "line": 189
+          }
+        ]
+      },
+      {
+        "drawable": "bg_white_card",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable/bg_white_card.xml"
+        ],
+        "image": null,
+        "disposition": "adapt-to-existing-css-tokens",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/info/TermsActivity.java",
+            "line": 197
+          },
+          {
+            "source": "java/com/example/releaf/ui/LiveSearchController.java",
+            "line": 74
+          },
+          {
+            "source": "java/com/example/releaf/ui/ReleafBaseActivity.java",
+            "line": 380
+          },
+          {
+            "source": "java/com/example/releaf/ui/ReleafBaseActivity.java",
+            "line": 783
+          },
+          {
+            "source": "java/com/example/releaf/waste/RecyclableMaterialsActivity.java",
+            "line": 67
+          },
+          {
+            "source": "java/com/example/releaf/waste/WasteExamplesBaseActivity.java",
+            "line": 71
+          },
+          {
+            "source": "res/layout/activity_about.xml",
+            "line": 66
+          },
+          {
+            "source": "res/layout/activity_biodegradable.xml",
+            "line": 72
+          },
+          {
+            "source": "res/layout/activity_common_pests.xml",
+            "line": 83
+          },
+          {
+            "source": "res/layout/activity_common_pests.xml",
+            "line": 130
+          },
+          {
+            "source": "res/layout/activity_common_pests.xml",
+            "line": 177
+          },
+          {
+            "source": "res/layout/activity_common_pests.xml",
+            "line": 224
+          },
+          {
+            "source": "res/layout/activity_common_pests.xml",
+            "line": 271
+          },
+          {
+            "source": "res/layout/activity_common_pests.xml",
+            "line": 318
+          },
+          {
+            "source": "res/layout/activity_common_pests.xml",
+            "line": 365
+          },
+          {
+            "source": "res/layout/activity_faq.xml",
+            "line": 66
+          },
+          {
+            "source": "res/layout/activity_faq.xml",
+            "line": 94
+          },
+          {
+            "source": "res/layout/activity_faq.xml",
+            "line": 122
+          },
+          {
+            "source": "res/layout/activity_faq.xml",
+            "line": 150
+          },
+          {
+            "source": "res/layout/activity_faq.xml",
+            "line": 178
+          },
+          {
+            "source": "res/layout/activity_faq.xml",
+            "line": 207
+          },
+          {
+            "source": "res/layout/activity_home.xml",
+            "line": 74
+          },
+          {
+            "source": "res/layout/activity_home.xml",
+            "line": 145
+          },
+          {
+            "source": "res/layout/activity_home.xml",
+            "line": 178
+          },
+          {
+            "source": "res/layout/activity_home.xml",
+            "line": 212
+          },
+          {
+            "source": "res/layout/activity_image.xml",
+            "line": 133
+          },
+          {
+            "source": "res/layout/activity_non_biodegradable.xml",
+            "line": 75
+          },
+          {
+            "source": "res/layout/activity_notification.xml",
+            "line": 131
+          },
+          {
+            "source": "res/layout/activity_pest_causes.xml",
+            "line": 83
+          },
+          {
+            "source": "res/layout/activity_pest_causes.xml",
+            "line": 130
+          },
+          {
+            "source": "res/layout/activity_pest_causes.xml",
+            "line": 167
+          },
+          {
+            "source": "res/layout/activity_pest_causes.xml",
+            "line": 214
+          },
+          {
+            "source": "res/layout/activity_pest_causes.xml",
+            "line": 251
+          },
+          {
+            "source": "res/layout/activity_pest_causes.xml",
+            "line": 288
+          },
+          {
+            "source": "res/layout/activity_pest_causes.xml",
+            "line": 335
+          },
+          {
+            "source": "res/layout/activity_pest_causes.xml",
+            "line": 372
+          },
+          {
+            "source": "res/layout/activity_pest_causes.xml",
+            "line": 409
+          },
+          {
+            "source": "res/layout/activity_pest_characteristics.xml",
+            "line": 83
+          },
+          {
+            "source": "res/layout/activity_pest_characteristics.xml",
+            "line": 130
+          },
+          {
+            "source": "res/layout/activity_pest_characteristics.xml",
+            "line": 177
+          },
+          {
+            "source": "res/layout/activity_pest_characteristics.xml",
+            "line": 224
+          },
+          {
+            "source": "res/layout/activity_pest_characteristics.xml",
+            "line": 271
+          },
+          {
+            "source": "res/layout/activity_pest_characteristics.xml",
+            "line": 308
+          },
+          {
+            "source": "res/layout/activity_pest_characteristics.xml",
+            "line": 345
+          },
+          {
+            "source": "res/layout/activity_pest_characteristics.xml",
+            "line": 392
+          },
+          {
+            "source": "res/layout/activity_pest_characteristics.xml",
+            "line": 429
+          },
+          {
+            "source": "res/layout/activity_pest_control.xml",
+            "line": 86
+          },
+          {
+            "source": "res/layout/activity_pest_control.xml",
+            "line": 117
+          },
+          {
+            "source": "res/layout/activity_pest_control.xml",
+            "line": 148
+          },
+          {
+            "source": "res/layout/activity_pest_control.xml",
+            "line": 179
+          },
+          {
+            "source": "res/layout/activity_pest_control.xml",
+            "line": 210
+          },
+          {
+            "source": "res/layout/activity_pest_control.xml",
+            "line": 242
+          },
+          {
+            "source": "res/layout/activity_pest_identification.xml",
+            "line": 94
+          },
+          {
+            "source": "res/layout/activity_pest_identification.xml",
+            "line": 131
+          },
+          {
+            "source": "res/layout/activity_pest_identification.xml",
+            "line": 178
+          },
+          {
+            "source": "res/layout/activity_pest_identification.xml",
+            "line": 225
+          },
+          {
+            "source": "res/layout/activity_pest_identification.xml",
+            "line": 272
+          },
+          {
+            "source": "res/layout/activity_pest_identification.xml",
+            "line": 319
+          },
+          {
+            "source": "res/layout/activity_pest_identification.xml",
+            "line": 348
+          },
+          {
+            "source": "res/layout/activity_pest_identification.xml",
+            "line": 377
+          },
+          {
+            "source": "res/layout/activity_pest_prevention.xml",
+            "line": 83
+          },
+          {
+            "source": "res/layout/activity_pest_prevention.xml",
+            "line": 130
+          },
+          {
+            "source": "res/layout/activity_pest_prevention.xml",
+            "line": 177
+          },
+          {
+            "source": "res/layout/activity_pest_prevention.xml",
+            "line": 224
+          },
+          {
+            "source": "res/layout/activity_pest_prevention.xml",
+            "line": 271
+          },
+          {
+            "source": "res/layout/activity_pest_prevention.xml",
+            "line": 308
+          },
+          {
+            "source": "res/layout/activity_pest_prevention.xml",
+            "line": 355
+          },
+          {
+            "source": "res/layout/activity_pest_prevention.xml",
+            "line": 384
+          },
+          {
+            "source": "res/layout/activity_pest_prevention.xml",
+            "line": 421
+          },
+          {
+            "source": "res/layout/activity_pest_techniques.xml",
+            "line": 83
+          },
+          {
+            "source": "res/layout/activity_pest_techniques.xml",
+            "line": 130
+          },
+          {
+            "source": "res/layout/activity_pest_techniques.xml",
+            "line": 177
+          },
+          {
+            "source": "res/layout/activity_pest_techniques.xml",
+            "line": 214
+          },
+          {
+            "source": "res/layout/activity_pest_techniques.xml",
+            "line": 251
+          },
+          {
+            "source": "res/layout/activity_pest_techniques.xml",
+            "line": 298
+          },
+          {
+            "source": "res/layout/activity_pest_techniques.xml",
+            "line": 345
+          },
+          {
+            "source": "res/layout/activity_pest_techniques.xml",
+            "line": 382
+          },
+          {
+            "source": "res/layout/activity_pest_techniques.xml",
+            "line": 419
+          },
+          {
+            "source": "res/layout/activity_pest_techniques.xml",
+            "line": 466
+          },
+          {
+            "source": "res/layout/activity_pest_techniques.xml",
+            "line": 495
+          },
+          {
+            "source": "res/layout/activity_plant_care.xml",
+            "line": 83
+          },
+          {
+            "source": "res/layout/activity_plant_care.xml",
+            "line": 130
+          },
+          {
+            "source": "res/layout/activity_plant_care.xml",
+            "line": 177
+          },
+          {
+            "source": "res/layout/activity_plant_care.xml",
+            "line": 224
+          },
+          {
+            "source": "res/layout/activity_plant_care.xml",
+            "line": 271
+          },
+          {
+            "source": "res/layout/activity_plant_care.xml",
+            "line": 318
+          },
+          {
+            "source": "res/layout/activity_plant_care.xml",
+            "line": 355
+          },
+          {
+            "source": "res/layout/activity_plant_information.xml",
+            "line": 83
+          },
+          {
+            "source": "res/layout/activity_plant_information.xml",
+            "line": 120
+          },
+          {
+            "source": "res/layout/activity_plant_information.xml",
+            "line": 149
+          },
+          {
+            "source": "res/layout/activity_plant_information.xml",
+            "line": 178
+          },
+          {
+            "source": "res/layout/activity_plant_information.xml",
+            "line": 207
+          },
+          {
+            "source": "res/layout/activity_plant_information.xml",
+            "line": 236
+          },
+          {
+            "source": "res/layout/activity_plant_information.xml",
+            "line": 265
+          },
+          {
+            "source": "res/layout/activity_plant_information.xml",
+            "line": 294
+          },
+          {
+            "source": "res/layout/activity_plant_information.xml",
+            "line": 323
+          },
+          {
+            "source": "res/layout/activity_plantation_management.xml",
+            "line": 86
+          },
+          {
+            "source": "res/layout/activity_plantation_management.xml",
+            "line": 117
+          },
+          {
+            "source": "res/layout/activity_plantation_management.xml",
+            "line": 148
+          },
+          {
+            "source": "res/layout/activity_plantation_management.xml",
+            "line": 179
+          },
+          {
+            "source": "res/layout/activity_plantation_management.xml",
+            "line": 211
+          },
+          {
+            "source": "res/layout/activity_recommended_plants.xml",
+            "line": 83
+          },
+          {
+            "source": "res/layout/activity_recommended_plants.xml",
+            "line": 130
+          },
+          {
+            "source": "res/layout/activity_recommended_plants.xml",
+            "line": 177
+          },
+          {
+            "source": "res/layout/activity_recommended_plants.xml",
+            "line": 224
+          },
+          {
+            "source": "res/layout/activity_recommended_plants.xml",
+            "line": 271
+          },
+          {
+            "source": "res/layout/activity_recommended_plants.xml",
+            "line": 318
+          },
+          {
+            "source": "res/layout/activity_recommended_plants.xml",
+            "line": 365
+          },
+          {
+            "source": "res/layout/activity_recyclable_materials.xml",
+            "line": 74
+          },
+          {
+            "source": "res/layout/activity_recyclable.xml",
+            "line": 83
+          },
+          {
+            "source": "res/layout/activity_recyclable.xml",
+            "line": 120
+          },
+          {
+            "source": "res/layout/activity_recyclable.xml",
+            "line": 184
+          },
+          {
+            "source": "res/layout/activity_recycling_concepts.xml",
+            "line": 86
+          },
+          {
+            "source": "res/layout/activity_recycling_tips.xml",
+            "line": 86
+          },
+          {
+            "source": "res/layout/activity_seasonal_planting_guide.xml",
+            "line": 83
+          },
+          {
+            "source": "res/layout/activity_seasonal_planting_guide.xml",
+            "line": 130
+          },
+          {
+            "source": "res/layout/activity_seasonal_planting_guide.xml",
+            "line": 177
+          },
+          {
+            "source": "res/layout/activity_seasonal_planting_guide.xml",
+            "line": 206
+          },
+          {
+            "source": "res/layout/activity_seasonal_planting_guide.xml",
+            "line": 235
+          },
+          {
+            "source": "res/layout/activity_seasonal_planting.xml",
+            "line": 85
+          },
+          {
+            "source": "res/layout/activity_soil_requirements.xml",
+            "line": 83
+          },
+          {
+            "source": "res/layout/activity_soil_requirements.xml",
+            "line": 112
+          },
+          {
+            "source": "res/layout/activity_soil_requirements.xml",
+            "line": 159
+          },
+          {
+            "source": "res/layout/activity_soil_requirements.xml",
+            "line": 233
+          },
+          {
+            "source": "res/layout/activity_soil_requirements.xml",
+            "line": 280
+          },
+          {
+            "source": "res/layout/activity_soil_requirements.xml",
+            "line": 317
+          },
+          {
+            "source": "res/layout/activity_terms.xml",
+            "line": 78
+          },
+          {
+            "source": "res/layout/activity_video.xml",
+            "line": 133
+          },
+          {
+            "source": "res/layout/activity_waste_classification.xml",
+            "line": 86
+          },
+          {
+            "source": "res/layout/activity_waste_classification.xml",
+            "line": 127
+          },
+          {
+            "source": "res/layout/activity_waste_classification.xml",
+            "line": 169
+          },
+          {
+            "source": "res/layout/activity_waste_management.xml",
+            "line": 86
+          },
+          {
+            "source": "res/layout/activity_waste_management.xml",
+            "line": 117
+          },
+          {
+            "source": "res/layout/activity_waste_management.xml",
+            "line": 148
+          },
+          {
+            "source": "res/layout/activity_waste_management.xml",
+            "line": 179
+          },
+          {
+            "source": "res/layout/activity_waste_management.xml",
+            "line": 211
+          },
+          {
+            "source": "res/layout/activity_waste_segregation.xml",
+            "line": 86
+          }
+        ]
+      },
+      {
+        "drawable": "bg_white_card_interactive",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable/bg_white_card_interactive.xml"
+        ],
+        "image": null,
+        "disposition": "adapt-to-existing-css-tokens",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/info/MenuActivity.java",
+            "line": 285
+          },
+          {
+            "source": "java/com/example/releaf/plantation/SeasonPickerBaseActivity.java",
+            "line": 21
+          },
+          {
+            "source": "java/com/example/releaf/ui/ReleafBaseActivity.java",
+            "line": 426
+          },
+          {
+            "source": "java/com/example/releaf/ui/ReleafBaseActivity.java",
+            "line": 650
+          },
+          {
+            "source": "java/com/example/releaf/ui/ReleafBaseActivity.java",
+            "line": 675
+          },
+          {
+            "source": "java/com/example/releaf/waste/WasteClassificationActivity.java",
+            "line": 29
+          }
+        ]
+      },
+      {
+        "drawable": "cardboard",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable/cardboard.png"
+        ],
+        "image": "img/waste/cardboard.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/waste/BiodegradableActivity.java",
+            "line": 35
+          }
+        ]
+      },
+      {
+        "drawable": "cardboard_boxes",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable/cardboard_boxes.png"
+        ],
+        "image": "img/waste/cardboard_boxes.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/waste/RecyclableActivity.java",
+            "line": 31
+          }
+        ]
+      },
+      {
+        "drawable": "ceramics",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable/ceramics.png"
+        ],
+        "image": "img/waste/ceramics.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/waste/NonBiodegradableActivity.java",
+            "line": 31
+          }
+        ]
+      },
+      {
+        "drawable": "chatgpt_image_reference",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable/chatgpt_image_reference.png"
+        ],
+        "image": "img/recycling/recycling_symbol.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/waste/RecyclingConceptsActivity.java",
+            "line": 25
+          },
+          {
+            "source": "java/com/example/releaf/waste/RecyclingConceptsActivity.java",
+            "line": 35
+          }
+        ]
+      },
+      {
+        "drawable": "coffee_grounds",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable/coffee_grounds.png"
+        ],
+        "image": "img/waste/coffee_grounds.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/waste/BiodegradableActivity.java",
+            "line": 40
+          }
+        ]
+      },
+      {
+        "drawable": "cotton_fabrics",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable/cotton_fabrics.png"
+        ],
+        "image": "img/waste/cotton_fabrics.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/waste/BiodegradableActivity.java",
+            "line": 37
+          }
+        ]
+      },
+      {
+        "drawable": "drainage",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable/drainage.png"
+        ],
+        "image": "img/soil/drainage.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/plantation/SoilRequirementsActivity.java",
+            "line": 24
+          }
+        ]
+      },
+      {
+        "drawable": "egg_shells",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable/egg_shells.png"
+        ],
+        "image": "img/waste/egg_shells.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/waste/BiodegradableActivity.java",
+            "line": 39
+          }
+        ]
+      },
+      {
+        "drawable": "electronics",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable/electronics.png"
+        ],
+        "image": "img/waste/electronics.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/waste/NonBiodegradableActivity.java",
+            "line": 30
+          }
+        ]
+      },
+      {
+        "drawable": "guide_cardboard",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/guide_cardboard.png"
+        ],
+        "image": "img/recycling/guide_cardboard.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/waste/RecyclableMaterialsActivity.java",
+            "line": 21
+          }
+        ]
+      },
+      {
+        "drawable": "guide_glass",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/guide_glass.png"
+        ],
+        "image": "img/recycling/guide_glass.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/waste/RecyclableMaterialsActivity.java",
+            "line": 22
+          }
+        ]
+      },
+      {
+        "drawable": "guide_metal",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/guide_metal.png"
+        ],
+        "image": "img/recycling/guide_metal.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/waste/RecyclableMaterialsActivity.java",
+            "line": 23
+          }
+        ]
+      },
+      {
+        "drawable": "guide_paper",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/guide_paper.png"
+        ],
+        "image": "img/recycling/guide_paper.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/waste/RecyclableMaterialsActivity.java",
+            "line": 20
+          }
+        ]
+      },
+      {
+        "drawable": "home_pest_icon",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/home_pest_icon.png"
+        ],
+        "image": "img/icons/home_pest_icon.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/activities/HomeActivity.java",
+            "line": 107
+          }
+        ]
+      },
+      {
+        "drawable": "home_plant_icon",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/home_plant_icon.png"
+        ],
+        "image": "img/icons/home_plant_icon.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/activities/HomeActivity.java",
+            "line": 104
+          }
+        ]
+      },
+      {
+        "drawable": "home_waste_icon",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/home_waste_icon.png"
+        ],
+        "image": "img/icons/home_waste_icon.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/activities/HomeActivity.java",
+            "line": 101
+          }
+        ]
+      },
+      {
+        "drawable": "ic_arrow_back_white_24",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable/ic_arrow_back_white_24.xml"
+        ],
+        "image": "img/icons/ic_arrow_back_white_24.svg",
+        "disposition": "convert-vector-to-svg",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/ui/ReleafBaseActivity.java",
+            "line": 199
+          },
+          {
+            "source": "res/layout/activity_pest_identification.xml",
+            "line": 38
+          },
+          {
+            "source": "res/layout/activity_terms.xml",
+            "line": 34
+          }
+        ]
+      },
+      {
+        "drawable": "ic_arrow_forward_dark_20",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable/ic_arrow_forward_dark_20.xml"
+        ],
+        "image": "img/icons/ic_arrow_forward_dark_20.svg",
+        "disposition": "convert-vector-to-svg",
+        "usedBy": [
+          {
+            "source": "res/layout/activity_main.xml",
+            "line": 73
+          }
+        ]
+      },
+      {
+        "drawable": "ic_bug_24",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable/ic_bug_24.xml"
+        ],
+        "image": "img/icons/ic_bug_24.svg",
+        "disposition": "convert-vector-to-svg",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/ui/ReleafBaseActivity.java",
+            "line": 562
+          }
+        ]
+      },
+      {
+        "drawable": "ic_camera_24",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable/ic_camera_24.xml"
+        ],
+        "image": "img/icons/ic_camera_24.svg",
+        "disposition": "convert-vector-to-svg",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/media/CameraActivity.java",
+            "line": 146
+          },
+          {
+            "source": "java/com/example/releaf/media/CameraActivity.java",
+            "line": 299
+          }
+        ]
+      },
+      {
+        "drawable": "ic_camera_white_24",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable/ic_camera_white_24.xml"
+        ],
+        "image": "img/icons/ic_camera_white_24.svg",
+        "disposition": "convert-vector-to-svg",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/ui/ReleafBaseActivity.java",
+            "line": 578
+          }
+        ]
+      },
+      {
+        "drawable": "ic_chevron_right_20",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable/ic_chevron_right_20.xml"
+        ],
+        "image": "img/icons/ic_chevron_right_20.svg",
+        "disposition": "convert-vector-to-svg",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/ui/LiveSearchController.java",
+            "line": 217
+          }
+        ]
+      },
+      {
+        "drawable": "ic_close_24",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable/ic_close_24.xml"
+        ],
+        "image": "img/icons/ic_close_24.svg",
+        "disposition": "convert-vector-to-svg",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/media/ImageViewerActivity.java",
+            "line": 51
+          },
+          {
+            "source": "java/com/example/releaf/media/VideoViewerActivity.java",
+            "line": 99
+          }
+        ]
+      },
+      {
+        "drawable": "ic_delete_24",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable/ic_delete_24.xml"
+        ],
+        "image": "img/icons/ic_delete_24.svg",
+        "disposition": "convert-vector-to-svg",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/media/ImageActivity.java",
+            "line": 88
+          },
+          {
+            "source": "java/com/example/releaf/media/VideoActivity.java",
+            "line": 138
+          }
+        ]
+      },
+      {
+        "drawable": "ic_faq_expand_24",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable/ic_faq_expand_24.xml"
+        ],
+        "image": "img/icons/ic_faq_expand_24.svg",
+        "disposition": "convert-vector-to-svg",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/info/FAQActivity.java",
+            "line": 270
+          }
+        ]
+      },
+      {
+        "drawable": "ic_greeting_bird",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/ic_greeting_bird.png"
+        ],
+        "image": "img/banners/ic_greeting_bird.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/activities/HomeActivity.java",
+            "line": 166
+          }
+        ]
+      },
+      {
+        "drawable": "ic_home_24",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable/ic_home_24.xml"
+        ],
+        "image": "img/icons/ic_home_24.svg",
+        "disposition": "convert-vector-to-svg",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/ui/ReleafBaseActivity.java",
+            "line": 537
+          }
+        ]
+      },
+      {
+        "drawable": "ic_launcher_foreground",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable/ic_launcher_foreground.xml"
+        ],
+        "image": null,
+        "disposition": "composite-or-variant-review",
+        "usedBy": [
+          {
+            "source": "res/mipmap-anydpi-v26/ic_launcher_round.xml",
+            "line": 6
+          },
+          {
+            "source": "res/mipmap-anydpi-v26/ic_launcher.xml",
+            "line": 6
+          }
+        ]
+      },
+      {
+        "drawable": "ic_launcher_icon_green",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable/ic_launcher_icon_green.xml"
+        ],
+        "image": null,
+        "disposition": "composite-or-variant-review",
+        "usedBy": [
+          {
+            "source": "res/mipmap-hdpi/ic_launcher_round.xml",
+            "line": 3
+          },
+          {
+            "source": "res/mipmap-hdpi/ic_launcher.xml",
+            "line": 3
+          },
+          {
+            "source": "res/mipmap-mdpi/ic_launcher_round.xml",
+            "line": 3
+          },
+          {
+            "source": "res/mipmap-mdpi/ic_launcher.xml",
+            "line": 3
+          },
+          {
+            "source": "res/mipmap-xhdpi/ic_launcher_round.xml",
+            "line": 3
+          },
+          {
+            "source": "res/mipmap-xhdpi/ic_launcher.xml",
+            "line": 3
+          },
+          {
+            "source": "res/mipmap-xxhdpi/ic_launcher_round.xml",
+            "line": 3
+          },
+          {
+            "source": "res/mipmap-xxhdpi/ic_launcher.xml",
+            "line": 3
+          },
+          {
+            "source": "res/mipmap-xxxhdpi/ic_launcher_round.xml",
+            "line": 3
+          },
+          {
+            "source": "res/mipmap-xxxhdpi/ic_launcher.xml",
+            "line": 3
+          }
+        ]
+      },
+      {
+        "drawable": "ic_menu_24",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable/ic_menu_24.xml"
+        ],
+        "image": "img/icons/ic_menu_24.svg",
+        "disposition": "convert-vector-to-svg",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/activities/HomeActivity.java",
+            "line": 226
+          },
+          {
+            "source": "java/com/example/releaf/ui/ReleafBaseActivity.java",
+            "line": 179
+          },
+          {
+            "source": "java/com/example/releaf/ui/ReleafBaseActivity.java",
+            "line": 227
+          },
+          {
+            "source": "res/layout/activity_pest_identification.xml",
+            "line": 63
+          },
+          {
+            "source": "res/layout/activity_terms.xml",
+            "line": 57
+          }
+        ]
+      },
+      {
+        "drawable": "ic_menu_close_24",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable/ic_menu_close_24.xml"
+        ],
+        "image": "img/icons/ic_menu_close_24.svg",
+        "disposition": "convert-vector-to-svg",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/info/MenuActivity.java",
+            "line": 87
+          },
+          {
+            "source": "java/com/example/releaf/ui/ReleafBaseActivity.java",
+            "line": 283
+          }
+        ]
+      },
+      {
+        "drawable": "ic_notifications_24",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable/ic_notifications_24.xml"
+        ],
+        "image": "img/icons/ic_notifications_24.svg",
+        "disposition": "convert-vector-to-svg",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/activities/HomeActivity.java",
+            "line": 246
+          }
+        ]
+      },
+      {
+        "drawable": "ic_overview_chevron",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable/ic_overview_chevron.xml"
+        ],
+        "image": "img/icons/ic_overview_chevron.svg",
+        "disposition": "convert-vector-to-svg",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/ui/ReleafBaseActivity.java",
+            "line": 511
+          }
+        ]
+      },
+      {
+        "drawable": "ic_photo_library_24",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable/ic_photo_library_24.xml"
+        ],
+        "image": "img/icons/ic_photo_library_24.svg",
+        "disposition": "convert-vector-to-svg",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/activities/HomeActivity.java",
+            "line": 324
+          }
+        ]
+      },
+      {
+        "drawable": "ic_plant_24",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable/ic_plant_24.xml"
+        ],
+        "image": "img/icons/ic_plant_24.svg",
+        "disposition": "convert-vector-to-svg",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/ui/ReleafBaseActivity.java",
+            "line": 557
+          },
+          {
+            "source": "java/com/example/releaf/utils/NotificationHelper.java",
+            "line": 144
+          }
+        ]
+      },
+      {
+        "drawable": "ic_play_20",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable/ic_play_20.xml"
+        ],
+        "image": "img/icons/ic_play_20.svg",
+        "disposition": "convert-vector-to-svg",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/activities/HomeActivity.java",
+            "line": 328
+          },
+          {
+            "source": "java/com/example/releaf/media/VideoActivity.java",
+            "line": 129
+          },
+          {
+            "source": "java/com/example/releaf/ui/ReleafBaseActivity.java",
+            "line": 885
+          }
+        ]
+      },
+      {
+        "drawable": "ic_profile_faceless",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable/ic_profile_faceless.xml"
+        ],
+        "image": "img/icons/ic_profile_faceless.svg",
+        "disposition": "convert-vector-to-svg",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/activities/ProfileActivity.java",
+            "line": 309
+          }
+        ]
+      },
+      {
+        "drawable": "ic_recycling_24",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable/ic_recycling_24.xml"
+        ],
+        "image": "img/icons/ic_recycling_24.svg",
+        "disposition": "convert-vector-to-svg",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/ui/ReleafBaseActivity.java",
+            "line": 542
+          }
+        ]
+      },
+      {
+        "drawable": "ic_search_18",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable/ic_search_18.xml"
+        ],
+        "image": "img/icons/ic_search_18.svg",
+        "disposition": "convert-vector-to-svg",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/activities/HomeActivity.java",
+            "line": 276
+          },
+          {
+            "source": "java/com/example/releaf/ui/ReleafBaseActivity.java",
+            "line": 843
+          }
+        ]
+      },
+      {
+        "drawable": "ic_video_camera_24",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable/ic_video_camera_24.xml"
+        ],
+        "image": "img/icons/ic_video_camera_24.svg",
+        "disposition": "convert-vector-to-svg",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/media/CameraActivity.java",
+            "line": 293
+          },
+          {
+            "source": "java/com/example/releaf/media/VideoActivity.java",
+            "line": 122
+          }
+        ]
+      },
+      {
+        "drawable": "icon_can_emoji",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/icon_can_emoji.png"
+        ],
+        "image": "img/icons/icon_can_emoji.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/waste/RecyclableMaterialsActivity.java",
+            "line": 47
+          },
+          {
+            "source": "java/com/example/releaf/waste/RecyclableMaterialsActivity.java",
+            "line": 47
+          },
+          {
+            "source": "java/com/example/releaf/waste/RecyclableMaterialsActivity.java",
+            "line": 47
+          }
+        ]
+      },
+      {
+        "drawable": "icon_cardboard_emoji",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/icon_cardboard_emoji.png"
+        ],
+        "image": "img/icons/icon_cardboard_emoji.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/waste/RecyclableMaterialsActivity.java",
+            "line": 43
+          },
+          {
+            "source": "java/com/example/releaf/waste/RecyclableMaterialsActivity.java",
+            "line": 43
+          }
+        ]
+      },
+      {
+        "drawable": "icon_carton_emoji",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/icon_carton_emoji.png"
+        ],
+        "image": "img/icons/icon_carton_emoji.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/waste/RecyclableMaterialsActivity.java",
+            "line": 44
+          }
+        ]
+      },
+      {
+        "drawable": "icon_envelope_emoji",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/icon_envelope_emoji.png"
+        ],
+        "image": "img/icons/icon_envelope_emoji.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/waste/RecyclableMaterialsActivity.java",
+            "line": 42
+          }
+        ]
+      },
+      {
+        "drawable": "icon_gallery_emoji",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/icon_gallery_emoji.png"
+        ],
+        "image": "img/icons/icon_gallery_emoji.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/ui/ReleafBaseActivity.java",
+            "line": 884
+          }
+        ]
+      },
+      {
+        "drawable": "icon_glass_bottle_emoji",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/icon_glass_bottle_emoji.png"
+        ],
+        "image": "img/icons/icon_glass_bottle_emoji.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/waste/RecyclableMaterialsActivity.java",
+            "line": 45
+          }
+        ]
+      },
+      {
+        "drawable": "icon_glass_container_emoji",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/icon_glass_container_emoji.png"
+        ],
+        "image": "img/icons/icon_glass_container_emoji.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/waste/RecyclableMaterialsActivity.java",
+            "line": 46
+          }
+        ]
+      },
+      {
+        "drawable": "icon_glass_jar_emoji",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/icon_glass_jar_emoji.png"
+        ],
+        "image": "img/icons/icon_glass_jar_emoji.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/waste/RecyclableMaterialsActivity.java",
+            "line": 45
+          }
+        ]
+      },
+      {
+        "drawable": "icon_home_emoji",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/icon_home_emoji.png"
+        ],
+        "image": "img/icons/icon_home_emoji.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/ui/ReleafBaseActivity.java",
+            "line": 883
+          }
+        ]
+      },
+      {
+        "drawable": "icon_magazine_emoji",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/icon_magazine_emoji.png"
+        ],
+        "image": "img/icons/icon_magazine_emoji.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/waste/RecyclableMaterialsActivity.java",
+            "line": 42
+          }
+        ]
+      },
+      {
+        "drawable": "icon_newspaper_emoji",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/icon_newspaper_emoji.png"
+        ],
+        "image": "img/icons/icon_newspaper_emoji.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/waste/RecyclableMaterialsActivity.java",
+            "line": 41
+          }
+        ]
+      },
+      {
+        "drawable": "icon_notification_emoji",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/icon_notification_emoji.png"
+        ],
+        "image": "img/icons/icon_notification_emoji.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/ui/ReleafBaseActivity.java",
+            "line": 886
+          }
+        ]
+      },
+      {
+        "drawable": "icon_paper_emoji",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/icon_paper_emoji.png"
+        ],
+        "image": "img/icons/icon_paper_emoji.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/waste/RecyclableMaterialsActivity.java",
+            "line": 41
+          }
+        ]
+      },
+      {
+        "drawable": "icon_recycle_emoji",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/icon_recycle_emoji.png"
+        ],
+        "image": "img/icons/icon_recycle_emoji.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/waste/RecyclableMaterialsActivity.java",
+            "line": 48
+          },
+          {
+            "source": "java/com/example/releaf/waste/RecyclableMaterialsActivity.java",
+            "line": 48
+          },
+          {
+            "source": "java/com/example/releaf/waste/RecyclableMaterialsActivity.java",
+            "line": 48
+          }
+        ]
+      },
+      {
+        "drawable": "magazines",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable/magazines.png"
+        ],
+        "image": "img/waste/magazines.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/waste/RecyclableActivity.java",
+            "line": 32
+          }
+        ]
+      },
+      {
+        "drawable": "overview_common_pests_icon",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/overview_common_pests_icon.png"
+        ],
+        "image": "img/icons/overview_common_pests_icon.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/pest/PestControlActivity.java",
+            "line": 15
+          }
+        ]
+      },
+      {
+        "drawable": "overview_pest_causes_icon",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/overview_pest_causes_icon.png"
+        ],
+        "image": "img/icons/overview_pest_causes_icon.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/pest/PestControlActivity.java",
+            "line": 19
+          }
+        ]
+      },
+      {
+        "drawable": "overview_pest_characteristics_icon",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/overview_pest_characteristics_icon.png"
+        ],
+        "image": "img/icons/overview_pest_characteristics_icon.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/pest/PestControlActivity.java",
+            "line": 17
+          }
+        ]
+      },
+      {
+        "drawable": "overview_pest_prevention_icon",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/overview_pest_prevention_icon.png"
+        ],
+        "image": "img/icons/overview_pest_prevention_icon.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/pest/PestControlActivity.java",
+            "line": 21
+          }
+        ]
+      },
+      {
+        "drawable": "overview_pest_techniques_icon",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/overview_pest_techniques_icon.png"
+        ],
+        "image": "img/icons/overview_pest_techniques_icon.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/pest/PestControlActivity.java",
+            "line": 23
+          }
+        ]
+      },
+      {
+        "drawable": "overview_plant_care_icon",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/overview_plant_care_icon.png"
+        ],
+        "image": "img/icons/overview_plant_care_icon.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/plantation/PlantationManagementActivity.java",
+            "line": 21
+          }
+        ]
+      },
+      {
+        "drawable": "overview_plant_information_icon",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/overview_plant_information_icon.png"
+        ],
+        "image": "img/icons/overview_plant_information_icon.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/plantation/PlantationManagementActivity.java",
+            "line": 19
+          }
+        ]
+      },
+      {
+        "drawable": "overview_recommended_plants_icon",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/overview_recommended_plants_icon.png"
+        ],
+        "image": "img/icons/overview_recommended_plants_icon.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/plantation/PlantationManagementActivity.java",
+            "line": 17
+          }
+        ]
+      },
+      {
+        "drawable": "overview_recyclable_materials_icon",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/overview_recyclable_materials_icon.png"
+        ],
+        "image": "img/icons/overview_recyclable_materials_icon.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/waste/WasteManagementActivity.java",
+            "line": 19
+          }
+        ]
+      },
+      {
+        "drawable": "overview_recycling_concepts_icon",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/overview_recycling_concepts_icon.png"
+        ],
+        "image": "img/icons/overview_recycling_concepts_icon.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/waste/WasteManagementActivity.java",
+            "line": 21
+          }
+        ]
+      },
+      {
+        "drawable": "overview_recycling_tips_icon",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/overview_recycling_tips_icon.png"
+        ],
+        "image": "img/icons/overview_recycling_tips_icon.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/waste/WasteManagementActivity.java",
+            "line": 23
+          }
+        ]
+      },
+      {
+        "drawable": "overview_seasonal_planting_icon",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/overview_seasonal_planting_icon.png"
+        ],
+        "image": "img/icons/overview_seasonal_planting_icon.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/plantation/PlantationManagementActivity.java",
+            "line": 15
+          }
+        ]
+      },
+      {
+        "drawable": "overview_soil_requirements_icon",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/overview_soil_requirements_icon.png"
+        ],
+        "image": "img/icons/overview_soil_requirements_icon.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/plantation/PlantationManagementActivity.java",
+            "line": 23
+          }
+        ]
+      },
+      {
+        "drawable": "overview_waste_classification_icon",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/overview_waste_classification_icon.png"
+        ],
+        "image": "img/icons/overview_waste_classification_icon.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/waste/WasteManagementActivity.java",
+            "line": 15
+          }
+        ]
+      },
+      {
+        "drawable": "overview_waste_segregation_icon",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/overview_waste_segregation_icon.png"
+        ],
+        "image": "img/icons/overview_waste_segregation_icon.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/waste/WasteManagementActivity.java",
+            "line": 17
+          }
+        ]
+      },
+      {
+        "drawable": "paper_products",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable/paper_products.png"
+        ],
+        "image": "img/waste/paper_products.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/waste/BiodegradableActivity.java",
+            "line": 34
+          }
+        ]
+      },
+      {
+        "drawable": "pest_aphids",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/pest_aphids.png"
+        ],
+        "image": "img/pests/pest_aphids.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/data/PestRepository.java",
+            "line": 44
+          }
+        ]
+      },
+      {
+        "drawable": "pest_bean_weevil",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/pest_bean_weevil.png"
+        ],
+        "image": "img/pests/pest_bean_weevil.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/data/PestRepository.java",
+            "line": 218
+          }
+        ]
+      },
+      {
+        "drawable": "pest_brown_planthopper",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/pest_brown_planthopper.png"
+        ],
+        "image": "img/pests/pest_brown_planthopper.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/data/PestRepository.java",
+            "line": 134
+          }
+        ]
+      },
+      {
+        "drawable": "pest_cabbage_looper",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/pest_cabbage_looper.png"
+        ],
+        "image": "img/pests/pest_cabbage_looper.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/data/PestRepository.java",
+            "line": 170
+          }
+        ]
+      },
+      {
+        "drawable": "pest_caterpillars",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/pest_caterpillars.png"
+        ],
+        "image": "img/pests/pest_caterpillars.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/data/PestRepository.java",
+            "line": 56
+          }
+        ]
+      },
+      {
+        "drawable": "pest_citrus_leafminer",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/pest_citrus_leafminer.png"
+        ],
+        "image": "img/pests/pest_citrus_leafminer.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/data/PestRepository.java",
+            "line": 212
+          }
+        ]
+      },
+      {
+        "drawable": "pest_corn_borer",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/pest_corn_borer.png"
+        ],
+        "image": "img/pests/pest_corn_borer.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/data/PestRepository.java",
+            "line": 152
+          }
+        ]
+      },
+      {
+        "drawable": "pest_cucumber_beetles",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/pest_cucumber_beetles.png"
+        ],
+        "image": "img/pests/pest_cucumber_beetles.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/data/PestRepository.java",
+            "line": 110
+          }
+        ]
+      },
+      {
+        "drawable": "pest_cutworms",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/pest_cutworms.png"
+        ],
+        "image": "img/pests/pest_cutworms.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/data/PestRepository.java",
+            "line": 86
+          }
+        ]
+      },
+      {
+        "drawable": "pest_diamondback_moth",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/pest_diamondback_moth.png"
+        ],
+        "image": "img/pests/pest_diamondback_moth.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/data/PestRepository.java",
+            "line": 164
+          }
+        ]
+      },
+      {
+        "drawable": "pest_fall_armyworm",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/pest_fall_armyworm.png"
+        ],
+        "image": "img/pests/pest_fall_armyworm.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/data/PestRepository.java",
+            "line": 146
+          }
+        ]
+      },
+      {
+        "drawable": "pest_flea_beetles",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/pest_flea_beetles.png"
+        ],
+        "image": "img/pests/pest_flea_beetles.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/data/PestRepository.java",
+            "line": 104
+          }
+        ]
+      },
+      {
+        "drawable": "pest_fruit_flies",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/pest_fruit_flies.png"
+        ],
+        "image": "img/pests/pest_fruit_flies.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/data/PestRepository.java",
+            "line": 92
+          }
+        ]
+      },
+      {
+        "drawable": "pest_leafminers",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/pest_leafminers.png"
+        ],
+        "image": "img/pests/pest_leafminers.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/data/PestRepository.java",
+            "line": 98
+          }
+        ]
+      },
+      {
+        "drawable": "pest_mealybugs",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/pest_mealybugs.png"
+        ],
+        "image": "img/pests/pest_mealybugs.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/data/PestRepository.java",
+            "line": 74
+          }
+        ]
+      },
+      {
+        "drawable": "pest_potato_tuber_moth",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/pest_potato_tuber_moth.png"
+        ],
+        "image": "img/pests/pest_potato_tuber_moth.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/data/PestRepository.java",
+            "line": 206
+          }
+        ]
+      },
+      {
+        "drawable": "pest_psyllids",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/pest_psyllids.png"
+        ],
+        "image": "img/pests/pest_psyllids.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/data/PestRepository.java",
+            "line": 188
+          }
+        ]
+      },
+      {
+        "drawable": "pest_rice_black_bug",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/pest_rice_black_bug.png"
+        ],
+        "image": "img/pests/pest_rice_black_bug.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/data/PestRepository.java",
+            "line": 116
+          }
+        ]
+      },
+      {
+        "drawable": "pest_rice_hispa",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/pest_rice_hispa.png"
+        ],
+        "image": "img/pests/pest_rice_hispa.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/data/PestRepository.java",
+            "line": 140
+          }
+        ]
+      },
+      {
+        "drawable": "pest_rice_leaf_folder",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/pest_rice_leaf_folder.png"
+        ],
+        "image": "img/pests/pest_rice_leaf_folder.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/data/PestRepository.java",
+            "line": 128
+          }
+        ]
+      },
+      {
+        "drawable": "pest_rice_stem_borer",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/pest_rice_stem_borer.png"
+        ],
+        "image": "img/pests/pest_rice_stem_borer.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/data/PestRepository.java",
+            "line": 122
+          }
+        ]
+      },
+      {
+        "drawable": "pest_root_knot_nematodes",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/pest_root_knot_nematodes.png"
+        ],
+        "image": "img/pests/pest_root_knot_nematodes.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/data/PestRepository.java",
+            "line": 200
+          }
+        ]
+      },
+      {
+        "drawable": "pest_scale_insects",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/pest_scale_insects.png"
+        ],
+        "image": "img/pests/pest_scale_insects.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/data/PestRepository.java",
+            "line": 80
+          }
+        ]
+      },
+      {
+        "drawable": "pest_snails",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/pest_snails.png"
+        ],
+        "image": "img/pests/pest_snails.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/data/PestRepository.java",
+            "line": 194
+          }
+        ]
+      },
+      {
+        "drawable": "pest_spider_mites",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/pest_spider_mites.png"
+        ],
+        "image": "img/pests/pest_spider_mites.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/data/PestRepository.java",
+            "line": 62
+          }
+        ]
+      },
+      {
+        "drawable": "pest_squash_bug",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/pest_squash_bug.png"
+        ],
+        "image": "img/pests/pest_squash_bug.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/data/PestRepository.java",
+            "line": 176
+          }
+        ]
+      },
+      {
+        "drawable": "pest_stink_bugs",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/pest_stink_bugs.png"
+        ],
+        "image": "img/pests/pest_stink_bugs.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/data/PestRepository.java",
+            "line": 182
+          }
+        ]
+      },
+      {
+        "drawable": "pest_thrips",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/pest_thrips.png"
+        ],
+        "image": "img/pests/pest_thrips.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/data/PestRepository.java",
+            "line": 68
+          }
+        ]
+      },
+      {
+        "drawable": "pest_tomato_hornworm",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/pest_tomato_hornworm.png"
+        ],
+        "image": "img/pests/pest_tomato_hornworm.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/data/PestRepository.java",
+            "line": 158
+          }
+        ]
+      },
+      {
+        "drawable": "pest_whiteflies",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/pest_whiteflies.png"
+        ],
+        "image": "img/pests/pest_whiteflies.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/data/PestRepository.java",
+            "line": 50
+          }
+        ]
+      },
+      {
+        "drawable": "plant_alugbati",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/plant_alugbati.png"
+        ],
+        "image": "img/plants/plant_alugbati.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/data/PlantRepository.java",
+            "line": 327
+          }
+        ]
+      },
+      {
+        "drawable": "plant_bell_pepper",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/plant_bell_pepper.png"
+        ],
+        "image": "img/plants/plant_bell_pepper.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/data/PlantRepository.java",
+            "line": 217
+          }
+        ]
+      },
+      {
+        "drawable": "plant_bitter_gourd",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/plant_bitter_gourd.png"
+        ],
+        "image": "img/plants/plant_bitter_gourd.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/data/PlantRepository.java",
+            "line": 229
+          }
+        ]
+      },
+      {
+        "drawable": "plant_border_design",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable/plant_border_design.png",
+          "res/drawable-hdpi/plant_border_design.png",
+          "res/drawable-mdpi/plant_border_design.png",
+          "res/drawable-xhdpi/plant_border_design.png",
+          "res/drawable-xxhdpi/plant_border_design.png",
+          "res/drawable-xxxhdpi/plant_border_design.png"
+        ],
+        "image": "img/branding/plant_border_design.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "res/layout/activity_main.xml",
+            "line": 87
+          }
+        ]
+      },
+      {
+        "drawable": "plant_bottle_gourd",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/plant_bottle_gourd.png"
+        ],
+        "image": "img/plants/plant_bottle_gourd.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/data/PlantRepository.java",
+            "line": 339
+          }
+        ]
+      },
+      {
+        "drawable": "plant_broccoli",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/plant_broccoli.png"
+        ],
+        "image": "img/plants/plant_broccoli.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/data/PlantRepository.java",
+            "line": 401
+          }
+        ]
+      },
+      {
+        "drawable": "plant_cabbage",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/plant_cabbage.png"
+        ],
+        "image": "img/plants/plant_cabbage.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/data/PlantRepository.java",
+            "line": 425
+          }
+        ]
+      },
+      {
+        "drawable": "plant_carrot",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/plant_carrot.png"
+        ],
+        "image": "img/plants/plant_carrot.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/data/PlantRepository.java",
+            "line": 437
+          }
+        ]
+      },
+      {
+        "drawable": "plant_cauliflower",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/plant_cauliflower.png"
+        ],
+        "image": "img/plants/plant_cauliflower.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/data/PlantRepository.java",
+            "line": 461
+          }
+        ]
+      },
+      {
+        "drawable": "plant_celery",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/plant_celery.png"
+        ],
+        "image": "img/plants/plant_celery.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/data/PlantRepository.java",
+            "line": 473
+          }
+        ]
+      },
+      {
+        "drawable": "plant_chili_pepper",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/plant_chili_pepper.png"
+        ],
+        "image": "img/plants/plant_chili_pepper.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/data/PlantRepository.java",
+            "line": 205
+          }
+        ]
+      },
+      {
+        "drawable": "plant_chinese_cabbage",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/plant_chinese_cabbage.png"
+        ],
+        "image": "img/plants/plant_chinese_cabbage.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/data/PlantRepository.java",
+            "line": 449
+          }
+        ]
+      },
+      {
+        "drawable": "plant_corn",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/plant_corn.png"
+        ],
+        "image": "img/plants/plant_corn.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/data/PlantRepository.java",
+            "line": 315
+          }
+        ]
+      },
+      {
+        "drawable": "plant_cucumber",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/plant_cucumber.png"
+        ],
+        "image": "img/plants/plant_cucumber.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/data/PlantRepository.java",
+            "line": 279
+          }
+        ]
+      },
+      {
+        "drawable": "plant_eggplant",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/plant_eggplant.png"
+        ],
+        "image": "img/plants/plant_eggplant.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/data/PlantRepository.java",
+            "line": 145
+          }
+        ]
+      },
+      {
+        "drawable": "plant_kangkong",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/plant_kangkong.png"
+        ],
+        "image": "img/plants/plant_kangkong.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/data/PlantRepository.java",
+            "line": 291
+          }
+        ]
+      },
+      {
+        "drawable": "plant_lettuce",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/plant_lettuce.png"
+        ],
+        "image": "img/plants/plant_lettuce.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/data/PlantRepository.java",
+            "line": 389
+          }
+        ]
+      },
+      {
+        "drawable": "plant_mustard_greens",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/plant_mustard_greens.png"
+        ],
+        "image": "img/plants/plant_mustard_greens.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/data/PlantRepository.java",
+            "line": 241
+          }
+        ]
+      },
+      {
+        "drawable": "plant_okra",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/plant_okra.png"
+        ],
+        "image": "img/plants/plant_okra.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/data/PlantRepository.java",
+            "line": 181
+          }
+        ]
+      },
+      {
+        "drawable": "plant_peanut",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/plant_peanut.png"
+        ],
+        "image": "img/plants/plant_peanut.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/data/PlantRepository.java",
+            "line": 253
+          }
+        ]
+      },
+      {
+        "drawable": "plant_pechay",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/plant_pechay.png"
+        ],
+        "image": "img/plants/plant_pechay.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/data/PlantRepository.java",
+            "line": 193
+          }
+        ]
+      },
+      {
+        "drawable": "plant_potato",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/plant_potato.png"
+        ],
+        "image": "img/plants/plant_potato.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/data/PlantRepository.java",
+            "line": 497
+          }
+        ]
+      },
+      {
+        "drawable": "plant_radish",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/plant_radish.png"
+        ],
+        "image": "img/plants/plant_radish.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/data/PlantRepository.java",
+            "line": 413
+          }
+        ]
+      },
+      {
+        "drawable": "plant_rice",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/plant_rice.png"
+        ],
+        "image": "img/plants/plant_rice.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/data/PlantRepository.java",
+            "line": 303
+          }
+        ]
+      },
+      {
+        "drawable": "plant_ridge_gourd",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/plant_ridge_gourd.png"
+        ],
+        "image": "img/plants/plant_ridge_gourd.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/data/PlantRepository.java",
+            "line": 351
+          }
+        ]
+      },
+      {
+        "drawable": "plant_snow_pea",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/plant_snow_pea.png"
+        ],
+        "image": "img/plants/plant_snow_pea.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/data/PlantRepository.java",
+            "line": 485
+          }
+        ]
+      },
+      {
+        "drawable": "plant_squash",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/plant_squash.png"
+        ],
+        "image": "img/plants/plant_squash.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/data/PlantRepository.java",
+            "line": 267
+          }
+        ]
+      },
+      {
+        "drawable": "plant_string_beans",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/plant_string_beans.png"
+        ],
+        "image": "img/plants/plant_string_beans.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/data/PlantRepository.java",
+            "line": 169
+          }
+        ]
+      },
+      {
+        "drawable": "plant_sweet_potato",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/plant_sweet_potato.png"
+        ],
+        "image": "img/plants/plant_sweet_potato.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/data/PlantRepository.java",
+            "line": 363
+          }
+        ]
+      },
+      {
+        "drawable": "plant_taro",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/plant_taro.png"
+        ],
+        "image": "img/plants/plant_taro.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/data/PlantRepository.java",
+            "line": 375
+          }
+        ]
+      },
+      {
+        "drawable": "plant_tomato",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/plant_tomato.png"
+        ],
+        "image": "img/plants/plant_tomato.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/data/PlantRepository.java",
+            "line": 157
+          }
+        ]
+      },
+      {
+        "drawable": "practice_prepare",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/practice_prepare.png"
+        ],
+        "image": "img/recycling/practice_prepare.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/waste/RecyclingConceptsActivity.java",
+            "line": 24
+          }
+        ]
+      },
+      {
+        "drawable": "practice_reuse",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/practice_reuse.png"
+        ],
+        "image": "img/recycling/practice_reuse.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/waste/RecyclingConceptsActivity.java",
+            "line": 25
+          }
+        ]
+      },
+      {
+        "drawable": "practice_separate",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/practice_separate.png"
+        ],
+        "image": "img/recycling/practice_separate.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/waste/RecyclingConceptsActivity.java",
+            "line": 24
+          }
+        ]
+      },
+      {
+        "drawable": "quote_1",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable/quote_1.png"
+        ],
+        "image": "img/banners/quote_1.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/activities/HomeActivity.java",
+            "line": 401
+          }
+        ]
+      },
+      {
+        "drawable": "quote_2",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable/quote_2.png"
+        ],
+        "image": "img/banners/quote_2.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/activities/HomeActivity.java",
+            "line": 402
+          }
+        ]
+      },
+      {
+        "drawable": "quote_3",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable/quote_3.png"
+        ],
+        "image": "img/banners/quote_3.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/activities/HomeActivity.java",
+            "line": 403
+          }
+        ]
+      },
+      {
+        "drawable": "quote_4",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable/quote_4.png"
+        ],
+        "image": "img/banners/quote_4.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/activities/HomeActivity.java",
+            "line": 404
+          }
+        ]
+      },
+      {
+        "drawable": "releaf_logo",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [],
+        "image": null,
+        "disposition": "unresolved",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/activities/HomeActivity.java",
+            "line": 216
+          },
+          {
+            "source": "java/com/example/releaf/activities/ProfileSetupActivity.java",
+            "line": 244
+          },
+          {
+            "source": "res/drawable/ic_launcher_foreground.xml",
+            "line": 13
+          },
+          {
+            "source": "res/drawable/ic_launcher_icon_green.xml",
+            "line": 17
+          },
+          {
+            "source": "res/drawable/launcher_icon_green.xml",
+            "line": 13
+          },
+          {
+            "source": "res/layout/activity_get_started.xml",
+            "line": 23
+          }
+        ]
+      },
+      {
+        "drawable": "releaf_logo_mark",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/releaf_logo_mark.png"
+        ],
+        "image": "img/branding/releaf_logo_mark.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/info/MenuActivity.java",
+            "line": 72
+          },
+          {
+            "source": "java/com/example/releaf/ui/ReleafBaseActivity.java",
+            "line": 268
+          }
+        ]
+      },
+      {
+        "drawable": "releaf_logo_wordmark",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/releaf_logo_wordmark.png"
+        ],
+        "image": "img/banners/releaf_logo_wordmark.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "res/drawable/splash_screen.xml",
+            "line": 18
+          },
+          {
+            "source": "res/layout/activity_main.xml",
+            "line": 19
+          }
+        ]
+      },
+      {
+        "drawable": "releaf_logo2_splash_icon",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/releaf_logo2_splash_icon.png"
+        ],
+        "image": "img/branding/releaf_logo2_splash_icon.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "res/values/themes.xml",
+            "line": 30
+          },
+          {
+            "source": "res/values-night/themes.xml",
+            "line": 28
+          }
+        ]
+      },
+      {
+        "drawable": "rubber",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable/rubber.png"
+        ],
+        "image": "img/waste/rubber.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/waste/NonBiodegradableActivity.java",
+            "line": 27
+          }
+        ]
+      },
+      {
+        "drawable": "season_cool_icon",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/season_cool_icon.png"
+        ],
+        "image": "img/seasons/season_cool_icon.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/plantation/RecommendedPlantsActivity.java",
+            "line": 120
+          },
+          {
+            "source": "java/com/example/releaf/plantation/SeasonPickerBaseActivity.java",
+            "line": 52
+          }
+        ]
+      },
+      {
+        "drawable": "season_dry_icon",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/season_dry_icon.png"
+        ],
+        "image": "img/seasons/season_dry_icon.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/plantation/RecommendedPlantsActivity.java",
+            "line": 121
+          },
+          {
+            "source": "java/com/example/releaf/plantation/SeasonPickerBaseActivity.java",
+            "line": 53
+          }
+        ]
+      },
+      {
+        "drawable": "season_rainy_icon",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/season_rainy_icon.png"
+        ],
+        "image": "img/seasons/season_rainy_icon.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/plantation/RecommendedPlantsActivity.java",
+            "line": 119
+          },
+          {
+            "source": "java/com/example/releaf/plantation/SeasonPickerBaseActivity.java",
+            "line": 51
+          }
+        ]
+      },
+      {
+        "drawable": "soil_loam",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable/soil_loam.png",
+          "res/drawable-nodpi/soil_loam.png"
+        ],
+        "image": "img/soil/soil_loam.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/plantation/SoilRequirementsActivity.java",
+            "line": 24
+          }
+        ]
+      },
+      {
+        "drawable": "soil_nutrients",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable/soil_nutrients.png",
+          "res/drawable-nodpi/soil_nutrients.png"
+        ],
+        "image": "img/soil/soil_nutrients.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/plantation/SoilRequirementsActivity.java",
+            "line": 24
+          }
+        ]
+      },
+      {
+        "drawable": "soil_ph2",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable/soil_ph2.png"
+        ],
+        "image": "img/soil/soil_ph2.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/plantation/SoilRequirementsActivity.java",
+            "line": 25
+          }
+        ]
+      },
+      {
+        "drawable": "soil_preparation_tips",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable/soil_preparation_tips.png"
+        ],
+        "image": "img/soil/soil_preparation_tips.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/plantation/SoilRequirementsActivity.java",
+            "line": 25
+          }
+        ]
+      },
+      {
+        "drawable": "splash_screen",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable/splash_screen.xml"
+        ],
+        "image": null,
+        "disposition": "composite-or-variant-review",
+        "usedBy": [
+          {
+            "source": "res/values/themes.xml",
+            "line": 21
+          },
+          {
+            "source": "res/values-night/themes.xml",
+            "line": 19
+          }
+        ]
+      },
+      {
+        "drawable": "steel_cans",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable/steel_cans.png"
+        ],
+        "image": "img/waste/steel_cans.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/waste/RecyclableActivity.java",
+            "line": 30
+          }
+        ]
+      },
+      {
+        "drawable": "synthetic_fabrics",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable/synthetic_fabrics.png"
+        ],
+        "image": "img/waste/synthetic_fabrics.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/waste/NonBiodegradableActivity.java",
+            "line": 28
+          }
+        ]
+      },
+      {
+        "drawable": "treated_wood",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable/treated_wood.png"
+        ],
+        "image": "img/waste/treated_wood.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/waste/NonBiodegradableActivity.java",
+            "line": 32
+          }
+        ]
+      },
+      {
+        "drawable": "waste_food_scraps",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/waste_food_scraps.png"
+        ],
+        "image": "img/waste/waste_food_scraps.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/waste/BiodegradableActivity.java",
+            "line": 31
+          },
+          {
+            "source": "java/com/example/releaf/waste/WasteClassificationActivity.java",
+            "line": 21
+          }
+        ]
+      },
+      {
+        "drawable": "waste_glass",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/waste_glass.png"
+        ],
+        "image": "img/waste/waste_glass.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/waste/RecyclableActivity.java",
+            "line": 26
+          }
+        ]
+      },
+      {
+        "drawable": "waste_leaves",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/waste_leaves.png"
+        ],
+        "image": "img/waste/waste_leaves.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/waste/BiodegradableActivity.java",
+            "line": 32
+          }
+        ]
+      },
+      {
+        "drawable": "waste_metal",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/waste_metal.png"
+        ],
+        "image": "img/waste/waste_metal.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/waste/RecyclableActivity.java",
+            "line": 27
+          }
+        ]
+      },
+      {
+        "drawable": "waste_other_plastics",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/waste_other_plastics.png"
+        ],
+        "image": "img/waste/waste_other_plastics.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/waste/NonBiodegradableActivity.java",
+            "line": 26
+          }
+        ]
+      },
+      {
+        "drawable": "waste_paper",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/waste_paper.png"
+        ],
+        "image": "img/waste/waste_paper.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/waste/RecyclableActivity.java",
+            "line": 25
+          }
+        ]
+      },
+      {
+        "drawable": "waste_plant_materials",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/waste_plant_materials.png"
+        ],
+        "image": "img/waste/waste_plant_materials.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/waste/BiodegradableActivity.java",
+            "line": 33
+          }
+        ]
+      },
+      {
+        "drawable": "waste_plastic_bottles",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/waste_plastic_bottles.png"
+        ],
+        "image": "img/waste/waste_plastic_bottles.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/waste/NonBiodegradableActivity.java",
+            "line": 25
+          },
+          {
+            "source": "java/com/example/releaf/waste/RecyclableMaterialsActivity.java",
+            "line": 24
+          },
+          {
+            "source": "java/com/example/releaf/waste/WasteClassificationActivity.java",
+            "line": 22
+          }
+        ]
+      },
+      {
+        "drawable": "waste_selected_plastics",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable-nodpi/waste_selected_plastics.png"
+        ],
+        "image": "img/waste/waste_selected_plastics.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/waste/RecyclableActivity.java",
+            "line": 28
+          },
+          {
+            "source": "java/com/example/releaf/waste/WasteClassificationActivity.java",
+            "line": 23
+          }
+        ]
+      },
+      {
+        "drawable": "wood",
+        "androidResourceType": "drawable",
+        "androidResourceFiles": [
+          "res/drawable/wood.png"
+        ],
+        "image": "img/waste/wood.png",
+        "disposition": "copy-original-image",
+        "usedBy": [
+          {
+            "source": "java/com/example/releaf/waste/BiodegradableActivity.java",
+            "line": 36
+          }
+        ]
+      },
+      {
+        "drawable": "ic_launcher",
+        "androidResourceType": "mipmap",
+        "androidResourceFiles": [
+          "res/mipmap-anydpi-v26/ic_launcher.xml",
+          "res/mipmap-hdpi/ic_launcher.xml",
+          "res/mipmap-mdpi/ic_launcher.xml",
+          "res/mipmap-xhdpi/ic_launcher.xml",
+          "res/mipmap-xxhdpi/ic_launcher.xml",
+          "res/mipmap-xxxhdpi/ic_launcher.xml"
+        ],
+        "image": null,
+        "disposition": "composite-or-variant-review",
+        "usedBy": [
+          {
+            "source": "AndroidManifest.xml",
+            "line": 14
+          }
+        ]
+      },
+      {
+        "drawable": "ic_launcher_round",
+        "androidResourceType": "mipmap",
+        "androidResourceFiles": [
+          "res/mipmap-anydpi-v26/ic_launcher_round.xml",
+          "res/mipmap-hdpi/ic_launcher_round.xml",
+          "res/mipmap-mdpi/ic_launcher_round.xml",
+          "res/mipmap-xhdpi/ic_launcher_round.xml",
+          "res/mipmap-xxhdpi/ic_launcher_round.xml",
+          "res/mipmap-xxxhdpi/ic_launcher_round.xml"
+        ],
+        "image": null,
+        "disposition": "composite-or-variant-review",
+        "usedBy": [
+          {
+            "source": "AndroidManifest.xml",
+            "line": 16
+          }
+        ]
+      }
+    ]
+  },
+  "reports": {
+    "formattedStrings": [
+      {
+        "source": "res/values/strings.xml",
+        "line": 66,
+        "matches": [
+          "%1$d"
+        ],
+        "value": "End of list: %1$d plant"
+      },
+      {
+        "source": "res/values/strings.xml",
+        "line": 67,
+        "matches": [
+          "%1$d"
+        ],
+        "value": "End of list: %1$d plants"
+      },
+      {
+        "source": "res/values/strings.xml",
+        "line": 70,
+        "matches": [
+          "%1$d"
+        ],
+        "value": "End of list: %1$d pest"
+      },
+      {
+        "source": "res/values/strings.xml",
+        "line": 71,
+        "matches": [
+          "%1$d"
+        ],
+        "value": "End of list: %1$d pests"
+      },
+      {
+        "source": "res/values/strings.xml",
+        "line": 61,
+        "matches": [
+          "%1$s"
+        ],
+        "value": "Planted on %1$s"
+      }
+    ],
+    "htmlStrings": [],
+    "warnings": [
+      "Known missing drawable: releaf_logo"
+    ]
+  },
+  "datasets": {
+    "plants.js": {
+      "exportName": "plants",
+      "sources": [
+        "java/com/example/releaf/data/PlantRepository.java"
+      ],
+      "counts": {
+        "records": 30,
+        "careSteps": 90
+      },
+      "sha256": "43fb497175ef2a0ecd7999d37ec6a744d8b20bfe6938b6dbac69b9020d763b97"
+    },
+    "pests.js": {
+      "exportName": "pests",
+      "sources": [
+        "java/com/example/releaf/data/PestRepository.java"
+      ],
+      "counts": {
+        "records": 30,
+        "commonDescriptions": 30,
+        "characteristicsDescriptions": 30
+      },
+      "sha256": "540ad3d1e1421a755efb600f78852e041b9aeb3cfeb414093be393382614db9a"
+    },
+    "harvest_data.js": {
+      "exportName": "harvestData",
+      "sources": [
+        "java/com/example/releaf/data/PlantHarvestData.java"
+      ],
+      "counts": {
+        "records": 30,
+        "fallbackDays": 60
+      },
+      "sha256": "44d9ed34312136b9144c509fd1669e35ad0c11afb907f8d7055e74c2bf05cc24"
+    },
+    "seasons.js": {
+      "exportName": "seasons",
+      "sources": [
+        "java/com/example/releaf/data/SeasonRepository.java",
+        "java/com/example/releaf/plantation/SeasonDetailActivity.java",
+        "java/com/example/releaf/plantation/SeasonPickerBaseActivity.java"
+      ],
+      "counts": {
+        "records": 3,
+        "cropEntries": 18
+      },
+      "sha256": "dc070d1e5059ae46e3aed6c8ef464f2eb3fc5e4448122f0e6fab148af48edc84"
+    },
+    "recommended_plants.js": {
+      "exportName": "recommendedPlants",
+      "sources": [
+        "java/com/example/releaf/plantation/RecommendedPlantsActivity.java"
+      ],
+      "counts": {
+        "groups": 3,
+        "placements": 30,
+        "distinctPlantIds": 29
+      },
+      "sha256": "33836f568ab17b267ffbc0be44e473e386ad137f1e911aa3e9791b18acfdb7ac"
+    },
+    "waste.js": {
+      "exportName": "waste",
+      "sources": [
+        "java/com/example/releaf/waste/WasteClassificationActivity.java",
+        "java/com/example/releaf/waste/BiodegradableActivity.java",
+        "java/com/example/releaf/waste/NonBiodegradableActivity.java",
+        "java/com/example/releaf/waste/RecyclableActivity.java"
+      ],
+      "counts": {
+        "categories": 3,
+        "examples": 26,
+        "categoryCounts": [
+          {
+            "title": "BIODEGRADABLE",
+            "records": 10
+          },
+          {
+            "title": "NON-BIODEGRADABLE",
+            "records": 8
+          },
+          {
+            "title": "RECYCLABLE",
+            "records": 8
+          }
+        ]
+      },
+      "sha256": "8111ee58784440e399b3e2b3f263fe897b34170852738f8b0761527173564f3a"
+    },
+    "waste_segregation.js": {
+      "exportName": "wasteSegregation",
+      "sources": [
+        "java/com/example/releaf/waste/WasteSegregationActivity.java"
+      ],
+      "counts": {
+        "records": 10
+      },
+      "sha256": "33fcf224b94c0b9e7eb81adb4c62d84fea343b974d1ef0bc241eb77f8120c94b"
+    },
+    "recycling_tips.js": {
+      "exportName": "recyclingTips",
+      "sources": [
+        "java/com/example/releaf/waste/RecyclingTipsActivity.java"
+      ],
+      "counts": {
+        "records": 10
+      },
+      "sha256": "62f845a8c99bdddc394f0df1491bffd9eb92219073a093139227710576c045a9"
+    },
+    "recyclable_materials.js": {
+      "exportName": "recyclableMaterials",
+      "sources": [
+        "java/com/example/releaf/waste/RecyclableMaterialsActivity.java"
+      ],
+      "counts": {
+        "groups": 5,
+        "examples": 16
+      },
+      "sha256": "0dffa5591d270301837f84fed5d40da7c812fd87adf544f5f0d51246b9fe723c"
+    },
+    "recycling_practices.js": {
+      "exportName": "recyclingPractices",
+      "sources": [
+        "java/com/example/releaf/waste/RecyclingConceptsActivity.java"
+      ],
+      "counts": {
+        "steps": 4
+      },
+      "sha256": "83ee9f2623fed057c37696ddff70d28852e3085e276dee3caeef6c0f0ba788e8"
+    },
+    "soil.js": {
+      "exportName": "soil",
+      "sources": [
+        "java/com/example/releaf/plantation/SoilRequirementsActivity.java",
+        "java/com/example/releaf/plantation/SoilDetailActivity.java"
+      ],
+      "counts": {
+        "topics": 5,
+        "detailBranches": 5
+      },
+      "sha256": "87389f4d1bd8d8c0ae7ef7e475ac3fa63dd8c6dd727796d7b8f6777e19e0c980"
+    },
+    "pest_guidance.js": {
+      "exportName": "pestGuidance",
+      "sources": [
+        "java/com/example/releaf/pest/PestCausesActivity.java",
+        "java/com/example/releaf/pest/PestPreventionActivity.java",
+        "java/com/example/releaf/pest/PestTechniquesActivity.java"
+      ],
+      "counts": {
+        "causes": 8,
+        "prevention": 12,
+        "techniques": 12
+      },
+      "sha256": "cb803242b240494a67b25293404a1b4ae35305b370f5f3fe9f74a819013e6e81"
+    },
+    "pest_identification_guide.js": {
+      "exportName": "pestIdentificationGuide",
+      "sources": [
+        "java/com/example/releaf/pest/PestIdentificationActivity.java",
+        "res/layout/activity_pest_identification.xml"
+      ],
+      "counts": {
+        "blocks": 9
+      },
+      "sha256": "cf8bab0fe7d6e63f4812be240a2b5d48671bec957738c4003b010a11209e0f63"
+    },
+    "faqs.js": {
+      "exportName": "faqs",
+      "sources": [
+        "java/com/example/releaf/data/FaqRepository.java"
+      ],
+      "counts": {
+        "questions": 6,
+        "answers": 6
+      },
+      "sha256": "af6f2490bddf0550b34bc5632deea93a1d884b48d4daf07ec0f97d28b793ece7"
+    },
+    "about_content.js": {
+      "exportName": "aboutContent",
+      "sources": [
+        "java/com/example/releaf/info/AboutActivity.java"
+      ],
+      "counts": {
+        "sections": 7,
+        "features": 3,
+        "contactEmails": 5
+      },
+      "sha256": "87922de15324303097a616193f77dc043f02d80ee252b8c65417660a02fa7b99"
+    },
+    "terms_content.js": {
+      "exportName": "termsContent",
+      "sources": [
+        "java/com/example/releaf/info/TermsActivity.java"
+      ],
+      "counts": {
+        "clauses": 9,
+        "introductoryBlocks": 1,
+        "closingBlocks": 1
+      },
+      "sha256": "ce7e6fcb30e2ccc3ab73d574feb1a6204d6ff62b625dbca0baa9ec058c0c5e73"
+    },
+    "notification_defaults.js": {
+      "exportName": "notificationDefaults",
+      "sources": [
+        "java/com/example/releaf/media/NotificationActivity.java"
+      ],
+      "counts": {
+        "records": 3
+      },
+      "sha256": "a166c9065b615f6d4b5ab49f10da0a6eef76c3920fffe316a3a145236da1e84d"
+    },
+    "home_banner_slides.js": {
+      "exportName": "homeBannerSlides",
+      "sources": [
+        "java/com/example/releaf/activities/HomeActivity.java"
+      ],
+      "counts": {
+        "slides": 4,
+        "intervalMs": 2400
+      },
+      "sha256": "303ac9de55934d10fbd221cb1cf7d689fe4703995006a745cecca0aa4183ce3b"
+    },
+    "search_topics.js": {
+      "exportName": "searchTopics",
+      "sources": [
+        "java/com/example/releaf/data/SearchRepository.java",
+        "java/com/example/releaf/ui/LiveSearchController.java",
+        "java/com/example/releaf/data/PlantRepository.java",
+        "java/com/example/releaf/data/PestRepository.java"
+      ],
+      "counts": {
+        "total": 84,
+        "staticTopics": 24,
+        "plantResults": 30,
+        "pestResults": 30
+      },
+      "sha256": "bf8bf7259a53dae1db51b821bc4f28ac4ec731b1f0129edbc10d156ef5704a4f"
+    },
+    "app_content.js": {
+      "exportName": "appContent",
+      "sources": [
+        "java/com/example/releaf/MainActivity.java",
+        "java/com/example/releaf/activities/HomeActivity.java",
+        "java/com/example/releaf/activities/ProfileSetupActivity.java",
+        "java/com/example/releaf/activities/ProfileActivity.java",
+        "java/com/example/releaf/info/MenuActivity.java",
+        "java/com/example/releaf/waste/WasteManagementActivity.java",
+        "java/com/example/releaf/plantation/PlantationManagementActivity.java",
+        "java/com/example/releaf/pest/PestControlActivity.java",
+        "res/values/strings.xml"
+      ],
+      "counts": {
+        "strings": 53,
+        "plurals": 2,
+        "homeModules": 3,
+        "mediaShortcuts": 2,
+        "menuEntries": 4
+      },
+      "sha256": "8911f66f14b483bb7cb05365ed743b51300475b35f586f91e188b4b59a3c7f06"
+    }
+  }
+}

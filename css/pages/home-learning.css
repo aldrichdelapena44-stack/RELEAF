@@ -1,0 +1,978 @@
+/* =========================================================
+   RELEAF - HOMEPAGE LEARNING SECTIONS
+   ========================================================= */
+
+/* =========================================================
+   1. SHARED DARK SECTION STYLING
+   ========================================================= */
+
+.home-seasonal,
+.home-statistics,
+.home-timeline {
+  padding-block: var(--section-space);
+  color: var(--color-text-light);
+  background: var(--color-primary);
+}
+
+.home-seasonal .home-section-heading__description,
+.home-statistics .home-section-heading__description,
+.home-timeline .home-section-heading__description {
+  color: var(--color-text-muted-dark);
+}
+
+.home-seasonal .btn-outline,
+.home-timeline .btn-outline {
+  color: var(--color-text-light);
+  border-color: var(--color-text-muted-dark);
+}
+
+.home-seasonal .btn-outline:hover,
+.home-timeline .btn-outline:hover {
+  color: var(--color-text-primary);
+  background: var(--color-accent);
+}
+
+/* =========================================================
+   2. INTERACTIVE SEASONAL SWITCHER
+   ========================================================= */
+
+.home-seasonal {
+  background:
+    radial-gradient(
+      ellipse at 10% 50%,
+      rgba(74, 95, 75, 0.55),
+      transparent 48%
+    ),
+    var(--color-primary);
+}
+
+.season-switcher {
+  display: grid;
+  gap: 32px;
+}
+
+.season-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+
+  padding: 8px;
+
+  border: 1px solid rgba(219, 228, 166, 0.22);
+  border-radius: var(--radius-lg);
+
+  background: var(--color-surface-dark);
+}
+
+.season-tab {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  flex: 1 1 150px;
+
+  min-height: 54px;
+  padding: 12px 20px;
+
+  color: var(--color-text-light);
+  background: transparent;
+
+  border: 1px solid transparent;
+  border-radius: var(--radius-pill);
+
+  font-size: 0.9rem;
+  font-weight: 700;
+
+  transition:
+    background var(--transition-fast),
+    color var(--transition-fast);
+}
+
+.season-tab:hover {
+  border-color: var(--color-accent);
+}
+
+.season-tab[aria-selected="true"] {
+  color: var(--color-text-primary);
+  background: var(--color-accent);
+  border-color: var(--color-accent);
+}
+
+.season-tab img {
+  width: 27px;
+  height: 27px;
+
+  padding: 3px;
+
+  background: var(--color-background);
+  border-radius: 50%;
+
+  object-fit: contain;
+}
+
+.season-panel {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.45fr);
+  align-items: start;
+
+  gap: clamp(24px, 4vw, 52px);
+}
+
+.season-visual {
+  position: relative;
+  isolation: isolate;
+
+  display: grid;
+  justify-items: center;
+  align-content: center;
+
+  gap: 20px;
+
+  min-height: 400px;
+  padding: 30px;
+
+  color: var(--color-text-light);
+
+  background:
+    radial-gradient(
+      circle at 50% 30%,
+      rgba(219, 228, 166, 0.13),
+      transparent 55%
+    ),
+    var(--color-surface-dark);
+
+  border: 1px solid rgba(219, 228, 166, 0.25);
+  border-radius: var(--panel-radius);
+
+  overflow: hidden;
+}
+
+.season-visual__art {
+  position: absolute;
+  inset: 0;
+
+  z-index: -1;
+
+  width: 100%;
+  height: 100%;
+
+  color: var(--color-accent);
+
+  opacity: 0.38;
+
+  pointer-events: none;
+}
+
+.season-visual__icon {
+  display: grid;
+  place-items: center;
+
+  width: 132px;
+  height: 132px;
+
+  padding: 25px;
+
+  background: var(--color-background);
+  border-radius: 50%;
+
+  box-shadow:
+    0 0 0 14px rgba(219, 228, 166, 0.10),
+    0 0 0 28px rgba(219, 228, 166, 0.05);
+}
+
+.season-visual__icon img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: contain;
+}
+
+.season-visual h3 {
+  color: var(--color-accent);
+
+  font-size: clamp(1.5rem, 3vw, 2.2rem);
+  text-align: center;
+}
+
+.season-visual__dates {
+  color: var(--color-text-light);
+
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.season-visual__count {
+  padding: 7px 14px;
+
+  color: var(--color-text-primary);
+  background: var(--color-accent);
+
+  border-radius: var(--radius-pill);
+
+  font-size: var(--font-xs);
+  font-weight: 700;
+}
+
+.season-visual__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+
+  margin-top: 10px;
+}
+
+.season-crops {
+  display: grid;
+  gap: 16px;
+
+  min-width: 0;
+}
+
+.season-crops > h3 {
+  font-size: 1.4rem;
+}
+
+.season-crops__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+
+  gap: 12px;
+}
+
+.season-crop {
+  display: grid;
+  align-content: start;
+
+  gap: 12px;
+
+  min-width: 0;
+  padding: 18px;
+
+  color: var(--color-text-light);
+  background: var(--color-surface-dark);
+
+  border: 1px solid rgba(219, 228, 166, 0.18);
+  border-radius: var(--radius-lg);
+}
+
+.season-crop__top {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.season-crop__image {
+  flex-shrink: 0;
+
+  width: 52px;
+  height: 52px;
+
+  padding: 6px;
+
+  background: var(--color-background);
+
+  border-radius: var(--radius-md);
+
+  object-fit: contain;
+}
+
+.season-crop h4 {
+  color: var(--color-text-light);
+
+  font-size: 1rem;
+  line-height: 1.35;
+}
+
+.season-crop > p {
+  color: var(--color-text-muted-dark);
+
+  font-size: 0.875rem;
+  line-height: 1.7;
+}
+
+.harvest-estimate {
+  justify-self: start;
+
+  padding: 6px 10px;
+
+  color: var(--color-text-primary);
+  background: var(--color-accent);
+
+  border-radius: var(--radius-pill);
+
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+.harvest-guidance {
+  color: var(--color-text-muted-dark);
+  font-size: 0.8rem;
+  line-height: 1.65;
+}
+
+.harvest-guidance summary {
+  display: list-item;
+
+  min-height: 44px;
+  padding-block: 12px;
+
+  color: var(--color-accent);
+
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.harvest-guidance p {
+  margin-bottom: 8px;
+}
+
+.season-crops__note {
+  padding: 14px 16px;
+
+  color: var(--color-text-muted-dark);
+
+  border-left: 3px solid var(--color-accent);
+
+  font-size: 0.82rem;
+  line-height: 1.6;
+}
+
+.season-panel:not([hidden]) {
+  animation: seasonPanelEnter 300ms ease both;
+}
+
+@keyframes seasonPanelEnter {
+
+  from {
+    opacity: 0.5;
+    transform: translateY(8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =========================================================
+   3. GLASSMORPHIC STATISTICS BENTO
+   ========================================================= */
+
+.home-statistics {
+  padding-top: 40px;
+}
+
+.statistics-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+
+  gap: var(--grid-gap);
+}
+
+.stat-card {
+  position: relative;
+  isolation: isolate;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 13px;
+
+  min-width: 0;
+  padding: 24px;
+
+  color: var(--color-text-light);
+  background: var(--color-surface-dark);
+
+  border: 1px solid rgba(219, 228, 166, 0.22);
+  border-radius: var(--card-radius);
+
+  box-shadow: var(--shadow-medium);
+
+  overflow: hidden;
+
+  transition:
+    border-color var(--transition-fast),
+    box-shadow var(--transition-normal);
+}
+
+@supports (backdrop-filter: blur(10px)) {
+
+  .stat-card {
+    background: rgba(53, 70, 54, 0.80);
+    backdrop-filter: blur(10px);
+  }
+}
+
+.stat-card:hover {
+  border-color: var(--color-accent);
+  box-shadow: var(--shadow-large);
+}
+
+.stat-card__decoration {
+  position: absolute;
+  top: 18px;
+  right: 15px;
+
+  z-index: -1;
+
+  width: 85px;
+  height: 48px;
+
+  color: var(--color-accent);
+
+  opacity: 0.45;
+
+  pointer-events: none;
+}
+
+.stat-card__icon {
+  display: grid;
+  place-items: center;
+
+  width: 48px;
+  height: 48px;
+
+  color: var(--color-text-primary);
+  background: var(--color-accent);
+
+  border-radius: var(--radius-md);
+}
+
+.stat-card__icon img {
+  width: 30px;
+  height: 30px;
+
+  object-fit: contain;
+}
+
+.stat-card__number {
+  margin-top: 7px;
+
+  color: var(--color-accent);
+
+  font-family: var(--font-heading);
+  font-size: clamp(2.5rem, 4vw, 3.3rem);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.05em;
+}
+
+.stat-card h3 {
+  color: var(--color-text-light);
+  font-size: 1.1rem;
+}
+
+.stat-card p {
+  flex: 1;
+
+  color: var(--color-text-muted-dark);
+
+  font-size: 0.85rem;
+  line-height: 1.65;
+}
+
+.stat-card .btn {
+  align-self: flex-start;
+
+  margin-top: 7px;
+  padding-inline: 14px;
+}
+
+/* =========================================================
+   4. FOUR-STEP RECYCLING TIMELINE
+   ========================================================= */
+
+.home-timeline {
+  background:
+    radial-gradient(
+      ellipse at 100% 0%,
+      rgba(74, 95, 75, 0.50),
+      transparent 55%
+    ),
+    var(--color-primary);
+}
+
+.recycling-timeline {
+  display: grid;
+
+  grid-template-columns:
+    repeat(var(--step-count), minmax(0, 1fr));
+
+  gap: 20px;
+
+  margin: 36px 0 0;
+  padding: 0;
+
+  list-style: none;
+}
+
+.timeline-step {
+  position: relative;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  gap: 14px;
+
+  min-width: 0;
+
+  text-align: center;
+}
+
+.timeline-step:not(:last-child)::after {
+  content: "";
+
+  position: absolute;
+  top: 33px;
+  left: calc(50% + 35px);
+
+  width: calc(100% + 20px - 70px);
+
+  border-top: 1px dashed var(--color-accent);
+
+  opacity: 0.6;
+}
+
+.timeline-step__number {
+  position: relative;
+  z-index: 1;
+
+  display: grid;
+  place-items: center;
+
+  flex-shrink: 0;
+
+  width: 68px;
+  height: 68px;
+
+  color: var(--color-text-primary);
+  background: var(--color-accent);
+
+  border: 6px solid var(--color-primary);
+  border-radius: 50%;
+
+  box-shadow:
+    0 0 0 1px var(--color-accent),
+    inset 0 0 0 1px var(--color-primary);
+
+  font-family: var(--font-heading);
+  font-size: 1.25rem;
+  font-weight: 800;
+}
+
+.timeline-step__image {
+  display: grid;
+  place-items: center;
+
+  width: 112px;
+  height: 112px;
+
+  padding: 14px;
+
+  background: var(--color-background);
+
+  border: 1px solid var(--color-accent);
+  border-radius: var(--radius-lg);
+}
+
+.timeline-step__image img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: contain;
+}
+
+.timeline-step h3 {
+  color: var(--color-accent);
+  font-size: 1.2rem;
+}
+
+.timeline-step p {
+  max-width: 27ch;
+
+  color: var(--color-text-muted-dark);
+
+  font-size: 0.875rem;
+  line-height: 1.7;
+}
+
+.timeline-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+
+  gap: 12px;
+
+  margin-top: 36px;
+}
+
+/* =========================================================
+   5. SOIL REQUIREMENTS COLLAGE
+   ========================================================= */
+
+.home-soil {
+  padding-block: var(--section-space);
+
+  background:
+    radial-gradient(
+      ellipse at 0% 20%,
+      var(--color-surface-sage),
+      transparent 45%
+    ),
+    radial-gradient(
+      ellipse at 100% 100%,
+      rgba(219, 228, 166, 0.35),
+      transparent 50%
+    ),
+    var(--color-background);
+}
+
+.home-soil__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+
+  gap: clamp(32px, 7vw, 94px);
+}
+
+.soil-collage {
+  position: relative;
+  isolation: isolate;
+
+  min-width: 0;
+  aspect-ratio: 1.1 / 1;
+
+  padding: 16px;
+}
+
+.soil-collage__connector {
+  position: absolute;
+  inset: 0;
+
+  z-index: -1;
+
+  width: 100%;
+  height: 100%;
+
+  color: var(--color-secondary);
+
+  pointer-events: none;
+}
+
+.soil-collage__photo {
+  position: absolute;
+
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
+
+  min-width: 0;
+  min-height: 0;
+
+  padding: 18px;
+
+  background:
+    radial-gradient(
+      ellipse at center,
+      var(--color-background),
+      var(--color-surface-sage)
+    );
+
+  border: 6px solid var(--color-background);
+  border-radius: var(--radius-lg);
+
+  box-shadow: var(--shadow-medium);
+
+  overflow: hidden;
+}
+
+.soil-collage__photo img {
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+
+  object-fit: contain;
+}
+
+.soil-collage__photo figcaption {
+  padding-top: 12px;
+
+  color: var(--color-text-primary);
+
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.soil-collage__photo--main {
+  top: 5%;
+  left: 2%;
+
+  width: 78%;
+  height: 72%;
+}
+
+.soil-collage__photo--secondary {
+  right: 2%;
+  bottom: 5%;
+
+  z-index: 2;
+
+  width: 54%;
+  height: 48%;
+}
+
+.soil-collage__caption {
+  position: absolute;
+  left: 0;
+  bottom: 5%;
+
+  z-index: 3;
+
+  display: grid;
+  gap: 5px;
+
+  max-width: 48%;
+  padding: 14px 17px;
+
+  color: var(--color-text-primary);
+  background: var(--color-background);
+
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+
+  box-shadow: var(--shadow-medium);
+}
+
+.soil-collage__caption strong {
+  color: var(--color-primary);
+
+  font-family: var(--font-heading);
+  font-size: 1.1rem;
+}
+
+.soil-collage__caption span {
+  color: var(--color-text-muted);
+
+  font-size: 0.75rem;
+}
+
+.home-soil__content {
+  display: grid;
+  justify-items: start;
+
+  gap: 22px;
+}
+
+.home-soil__content h2 {
+  font-size: var(--font-section);
+  line-height: 1.12;
+  letter-spacing: -0.04em;
+}
+
+.home-soil__content > p {
+  color: var(--color-text-muted);
+
+  font-size: 1rem;
+  line-height: 1.75;
+}
+
+.soil-topic-list {
+  display: grid;
+  gap: 7px;
+
+  width: 100%;
+  margin: 0;
+  padding: 0;
+
+  list-style: none;
+}
+
+.soil-topic-link {
+  display: flex;
+  align-items: center;
+
+  gap: 12px;
+
+  min-height: 48px;
+  padding: 9px 12px;
+
+  border-radius: var(--radius-md);
+
+  font-size: 0.925rem;
+  font-weight: 600;
+}
+
+.soil-topic-link:hover {
+  background: var(--color-surface-sage);
+}
+
+.soil-topic-link__check {
+  display: grid;
+  place-items: center;
+
+  flex-shrink: 0;
+
+  width: 26px;
+  height: 26px;
+
+  color: var(--color-text-primary);
+  background: var(--color-accent);
+
+  border-radius: 50%;
+
+  font-weight: 800;
+}
+
+/* =========================================================
+   6. RESPONSIVE LAYOUT
+   ========================================================= */
+
+@media (max-width: 1024px) {
+
+  .season-panel {
+    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1fr);
+  }
+
+  .season-crops__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .statistics-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 800px) {
+
+  .season-panel,
+  .home-soil__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .season-visual {
+    min-height: 320px;
+  }
+
+  .season-crops__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .soil-collage {
+    width: min(100%, 550px);
+    margin-inline: auto;
+  }
+
+  .recycling-timeline {
+    grid-template-columns: 1fr;
+
+    gap: 30px;
+  }
+
+  .timeline-step {
+    display: grid;
+    grid-template-columns: 68px minmax(0, 1fr);
+
+    justify-items: start;
+    align-items: start;
+
+    column-gap: 20px;
+    row-gap: 10px;
+
+    text-align: left;
+  }
+
+  .timeline-step__number {
+    grid-column: 1;
+    grid-row: 1 / 4;
+  }
+
+  .timeline-step__image,
+  .timeline-step h3,
+  .timeline-step p {
+    grid-column: 2;
+  }
+
+  .timeline-step p {
+    max-width: 50ch;
+  }
+
+  .timeline-step:not(:last-child)::after {
+    top: 70px;
+    bottom: -28px;
+    left: 33px;
+
+    width: 0;
+
+    border-top: 0;
+    border-left: 1px dashed var(--color-accent);
+  }
+}
+
+@media (max-width: 520px) {
+
+  .season-tabs {
+    gap: 5px;
+    padding: 5px;
+  }
+
+  .season-tab {
+    flex-basis: 85px;
+
+    padding: 10px 8px;
+
+    font-size: 0.78rem;
+  }
+
+  .season-tab img {
+    display: none;
+  }
+
+  .season-crops__grid,
+  .statistics-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .season-visual {
+    min-height: 0;
+    padding: 30px 20px;
+  }
+
+  .season-visual__icon {
+    width: 100px;
+    height: 100px;
+    padding: 20px;
+  }
+
+  .soil-collage__photo {
+    padding: 10px;
+    border-width: 4px;
+  }
+
+  .soil-collage__caption {
+    padding: 10px 12px;
+  }
+
+  .soil-collage__caption strong {
+    font-size: 0.9rem;
+  }
+
+  .soil-collage__caption span {
+    font-size: 0.68rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  .season-panel:not([hidden]) {
+    animation: none;
+  }
+
+  .stat-card,
+  .season-tab {
+    transition: none;
+  }
+}

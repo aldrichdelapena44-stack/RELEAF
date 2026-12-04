@@ -1,0 +1,215 @@
+/* RELEAF - PRODUCTION ACCESSIBILITY AND TYPOGRAPHY */
+
+:root {
+  --font-heading:
+    "Manrope Variable",
+    Manrope,
+    "Segoe UI",
+    sans-serif;
+
+  --font-body:
+    "DM Sans Variable",
+    "DM Sans",
+    "Segoe UI",
+    sans-serif;
+
+  --panel-radius: var(--radius-xl, 28px);
+  --card-radius: var(--radius-lg, 20px);
+
+  --font-section: clamp(1.9rem, 3vw, 3rem);
+
+  --color-text-muted-dark: #D0D8C7;
+}
+
+body,
+button,
+input,
+select,
+textarea {
+  font-family: var(--font-body);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading);
+}
+
+/* Respect all intentionally hidden interfaces. */
+
+[hidden]:not([hidden="until-found"]) {
+  display: none !important;
+}
+
+/* Visible keyboard focus on light and dark surfaces. */
+
+:where(
+  a,
+  button,
+  input,
+  select,
+  textarea,
+  summary,
+  [tabindex]
+):focus-visible {
+  outline: 3px solid #DBE4A6;
+  outline-offset: 3px;
+  box-shadow: 0 0 0 6px #273628;
+}
+
+:where(h1, h2, h3, input, button, a) {
+  scroll-margin-top: 150px;
+}
+
+.education-page,
+.education-body,
+.education-detail__content,
+.learning-card,
+.learning-card__body,
+.profile-panel,
+.media-gallery-card {
+  min-width: 0;
+}
+
+.learning-card__body,
+.education-detail__content,
+.profile-details__row,
+.notification-card {
+  overflow-wrap: anywhere;
+}
+
+/* Consistent catalog dimensions. */
+
+.education-catalog .catalog-grid,
+.recommendation-group .catalog-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--grid-gap, 20px);
+}
+
+.education-detail .spec-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.education-detail .spec-grid > * {
+  min-width: 0;
+}
+
+.education-page img {
+  max-width: 100%;
+}
+
+.education-page button,
+.catalog-filter,
+.faq-item summary {
+  touch-action: manipulation;
+}
+
+/* Production-only application status. */
+
+.pwa-status-panel {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  padding: 22px;
+  color: #F8F7EF;
+  background: #1B261C;
+  border-top: 1px solid #314132;
+}
+
+.pwa-status-panel strong {
+  font-family: var(--font-heading);
+  font-size: 0.9rem;
+  color: #DBE4A6;
+}
+
+.pwa-status-panel p {
+  max-width: 60ch;
+  margin: 0;
+  font-size: 0.85rem;
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+}
+
+.pwa-status-panel button {
+  min-height: 44px;
+}
+
+/* Mobile and tablet adaptation. */
+
+@media (max-width: 1024px) {
+  .education-catalog .catalog-grid,
+  .recommendation-group .catalog-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 750px) {
+  .education-catalog .catalog-grid,
+  .recommendation-group .catalog-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .education-detail__content {
+    width: 100%;
+  }
+}
+
+@media (max-width: 420px) {
+  .education-catalog .catalog-grid,
+  .recommendation-group .catalog-grid,
+  .education-detail .spec-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .pwa-status-panel {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .pwa-status-panel button {
+    width: 100%;
+  }
+}
+
+/* Accessibility preferences. */
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+
+  [data-reveal] {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+
+  .education-page *,
+  .pwa-status-panel * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@media (forced-colors: active) {
+  .learning-card,
+  .profile-panel,
+  .faq-item,
+  .notification-card {
+    border: 1px solid CanvasText;
+  }
+
+  :focus-visible {
+    outline: 3px solid Highlight;
+    box-shadow: none;
+  }
+}

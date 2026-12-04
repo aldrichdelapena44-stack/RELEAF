@@ -1,0 +1,256 @@
+/* RELEAF - PROFILE AND ONBOARDING */
+
+.profile-setup {
+  display: grid;
+  place-items: center;
+
+  min-height: 100vh;
+  min-height: 100svh;
+
+  padding: 40px var(--page-gutter);
+
+  background:
+    radial-gradient(
+      ellipse at 0% 100%,
+      var(--color-surface-sage),
+      transparent 55%
+    ),
+    var(--color-background);
+}
+
+.profile-setup__card {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1fr);
+
+  width: min(100%, 1000px);
+
+  border: 1px solid var(--color-border);
+  border-radius: 32px;
+
+  background: var(--color-background);
+  box-shadow: var(--shadow-large);
+
+  overflow: hidden;
+}
+
+.profile-setup__visual {
+  display: grid;
+  align-content: center;
+  justify-items: center;
+
+  gap: 24px;
+  padding: 40px 28px;
+
+  color: var(--color-text-light);
+
+  background:
+    radial-gradient(
+      circle at 50% 30%,
+      var(--color-secondary),
+      transparent 60%
+    ),
+    var(--color-primary);
+
+  text-align: center;
+}
+
+.profile-setup__visual img {
+  width: min(180px, 75%);
+}
+
+.profile-setup__visual h2 {
+  color: var(--color-accent);
+  font-size: 2rem;
+}
+
+.profile-setup__visual p {
+  color: var(--color-text-muted-dark);
+  max-width: 30ch;
+  line-height: 1.7;
+}
+
+.profile-setup__body {
+  display: grid;
+  align-content: center;
+  gap: 20px;
+  min-width: 0;
+
+  padding: clamp(24px, 5vw, 48px);
+}
+
+.profile-setup__body h1 {
+  font-size: clamp(1.8rem, 3.5vw, 2.65rem);
+}
+
+.profile-setup__body > p {
+  color: var(--color-text-muted);
+  line-height: 1.7;
+}
+
+.profile-setup__back {
+  justify-self: start;
+  font-size: 0.875rem;
+  font-weight: 700;
+}
+
+.profile-setup__back:hover {
+  text-decoration: underline;
+}
+
+.account-tabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+
+  padding: 5px;
+
+  background: var(--color-surface-sage);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-pill);
+}
+
+.account-tabs a {
+  display: grid;
+  place-items: center;
+
+  min-height: 44px;
+  padding: 8px;
+
+  border-radius: var(--radius-pill);
+
+  font-size: 0.875rem;
+  font-weight: 700;
+  text-align: center;
+}
+
+.account-tabs a[aria-current="page"] {
+  color: var(--color-text-primary);
+  background: var(--color-accent);
+}
+
+.profile-setup__form {
+  display: grid;
+  gap: 20px;
+}
+
+.profile-setup__form .btn {
+  width: 100%;
+}
+
+.account-roles {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.account-roles legend {
+  margin-bottom: 12px;
+  font-weight: 700;
+}
+
+.account-roles__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.role-option {
+  display: flex;
+  align-items: center;
+
+  gap: 8px;
+  min-height: 60px;
+  padding: 12px;
+
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-md);
+
+  cursor: pointer;
+}
+
+.role-option:has(input:checked) {
+  background: var(--color-accent);
+}
+
+.role-option input {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--color-primary);
+}
+
+.account-notice {
+  padding: 15px;
+
+  color: var(--color-text-primary);
+  background: var(--color-surface-sage);
+
+  border-radius: var(--radius-md);
+
+  font-size: 0.8rem;
+  line-height: 1.6;
+}
+
+.account-error {
+  min-height: 1.2em;
+  color: var(--color-error);
+  font-size: 0.875rem;
+}
+
+@media (max-width: 700px) {
+
+  .profile-setup__card {
+    grid-template-columns: 1fr;
+  }
+
+  .profile-setup__visual {
+    padding: 24px;
+    gap: 14px;
+  }
+
+  .profile-setup__visual img {
+    width: 110px;
+  }
+
+  .profile-setup__visual h2 {
+    font-size: 1.5rem;
+  }
+}
+
+/* Local password fields retain the existing botanical form styling. */
+.account-password-label {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.account-password-toggle {
+  color: var(--color-text-primary);
+  background: transparent;
+  border: 0;
+  padding: 6px 4px;
+  text-decoration: underline;
+  font: inherit;
+  font-size: 0.8rem;
+  cursor: pointer;
+}
+.account-password-hint {
+  color: var(--color-text-muted);
+  font-size: 0.8rem;
+  line-height: 1.5;
+}
+.account-password-confirm[hidden] { display: none; }
+.account-legacy-option {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-size: 0.8rem;
+  line-height: 1.5;
+  cursor: pointer;
+}
+.account-legacy-option input {
+  flex: 0 0 auto;
+  width: 18px;
+  height: 18px;
+  accent-color: var(--color-primary);
+}

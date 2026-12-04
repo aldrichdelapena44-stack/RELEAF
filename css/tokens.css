@@ -1,0 +1,159 @@
+/* RELEAF - BOTANICAL DESIGN SYSTEM */
+
+:root {
+  color-scheme: light;
+
+  /* Approved brand palette */
+  --color-primary: #273628;
+  --color-primary-dark: #1B261C;
+  --color-secondary: #4A5F4B;
+  --color-accent: #DBE4A6;
+
+  --color-cta: #DBE4A6;
+  --color-cta-hover: #C8D48C;
+  --color-cta-text: #252D1E;
+  --color-cta-hover-text: #252D1E;
+
+  /* Surfaces */
+  --color-background: #F8F7EF;
+  --color-surface: #F8F7EF;
+  --color-surface-dark: #354636;
+  --color-surface-sage: #E8ECD3;
+  --color-surface-gold: #DBE4A6;
+  --color-surface-earth: #F0F1E2;
+  --color-white: #FFFFFF;
+
+  /* Existing component compatibility */
+  --color-green-light: #DBE4A6;
+  --color-green-lighter: #E8ECD3;
+  --color-green-soft: #E8ECD3;
+  --color-green-background: #F0F1E2;
+
+  /* Typography colors */
+  --color-text-primary: #252D1E;
+  --color-text-heading: #252D1E;
+  --color-text-secondary: #596B54;
+  --color-text-muted: #596B54;
+  --color-text-muted-dark: #D0D8C7;
+  --color-text-light: #F8F7EF;
+
+  /* Borders */
+  --color-border: #D8DDCB;
+  --color-border-light: #D8DDCB;
+  --color-border-dark: #314132;
+  --color-border-strong: #596B54;
+
+  --color-focus: #273628;
+  --color-focus-light: #273628;
+  --color-focus-dark: #DBE4A6;
+
+  /* Botanical footer */
+  --color-footer: #1B261C;
+  --color-wave-middle: #4A5F4B;
+  --color-wave-accent: #DBE4A6;
+
+  --color-foliage-back: #DBE4A6;
+  --color-foliage-middle: #4A5F4B;
+  --color-foliage-front: #354636;
+
+  /* Functional colors */
+  --color-success: #166534;
+  --color-warning: #92400E;
+  --color-error: #B91C1C;
+  --color-info: #1D4ED8;
+  --color-disabled: #9CA3AF;
+
+  --color-success-surface: #F0FDF4;
+  --color-warning-surface: #FEF3C7;
+  --color-error-surface: #FEF2F2;
+  --color-info-surface: #EFF6FF;
+
+  /* Typography */
+  --font-heading: 'Manrope', sans-serif;
+  --font-body: 'DM Sans', sans-serif;
+
+  --font-xs: 0.75rem;
+  --font-sm: 0.875rem;
+  --font-base: 1rem;
+  --font-md: 1.125rem;
+  --font-lg: 1.25rem;
+  --font-xl: 1.5rem;
+  --font-2xl: 2rem;
+  --font-3xl: 2.5rem;
+
+  --font-hero: clamp(2.75rem, 5.2vw, 4.5rem);
+  --font-section: clamp(1.9rem, 3.5vw, 3rem);
+
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --font-weight-extra-bold: 800;
+
+  --line-height-tight: 1.12;
+  --line-height-normal: 1.5;
+  --line-height-relaxed: 1.7;
+
+  /* Spacing */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+
+  --section-space: clamp(48px, 7vw, 112px);
+  --grid-gap: clamp(16px, 2vw, 24px);
+  --page-gutter: clamp(18px, 4vw, 48px);
+
+  /* Shapes */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-pill: 999px;
+  --radius-circle: 50%;
+  --card-radius: 20px;
+  --panel-radius: 28px;
+
+  /* Elevation */
+  --shadow-soft: 0 6px 24px rgba(27, 38, 28, 0.07);
+  --shadow-medium: 0 12px 32px rgba(27, 38, 28, 0.12);
+  --shadow-large: 0 20px 56px rgba(27, 38, 28, 0.20);
+
+  /* Layout */
+  --layout-max-width: 1440px;
+  --content-max-width: 1280px;
+
+  --header-top-height: 72px;
+  --header-sub-height: 48px;
+  --header-height: 120px;
+  --navigation-height: 48px;
+
+  --touch-target: 44px;
+  --sidebar-width: 380px;
+
+  /* Motion */
+  --motion-fast: 180ms;
+  --motion-normal: 300ms;
+  --motion-slow: 500ms;
+
+  --transition-fast: 180ms ease;
+  --transition-normal: 300ms ease;
+
+  --foliage-speed-back: 45s;
+  --foliage-speed-middle: 32s;
+  --foliage-speed-front: 22s;
+
+  /* Layer order */
+  --z-header: 100;
+  --z-navigation: 110;
+  --z-overlay: 200;
+  --z-drawer: 210;
+  --z-modal: 300;
+  --z-toast: 400;
+}

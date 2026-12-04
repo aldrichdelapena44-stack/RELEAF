@@ -1,0 +1,114 @@
+/* RELEAF - INFINITE BOTANICAL FOLIAGE DIVIDER */
+
+.foliage-divider {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  height: clamp(88px, 13vw, 180px);
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background: var(--color-background);
+}
+
+/* Every moving layer contains two identical full-width tiles. */
+
+.foliage__layer {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.foliage__track {
+  position: absolute;
+  inset: 0 auto 0 0;
+
+  display: flex;
+  width: 200%;
+  height: 100%;
+
+  will-change: transform;
+  backface-visibility: hidden;
+
+  animation-name: leafScrollLeft;
+  animation-duration: var(--leaf-duration);
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+.foliage__tile {
+  display: block;
+  flex: 0 0 50%;
+  width: 50%;
+  height: 100%;
+  max-width: none;
+  fill: currentColor;
+}
+
+/* Three independent parallax speeds */
+
+.foliage__layer--back {
+  z-index: 1;
+  color: var(--color-foliage-back);
+  --leaf-duration: var(--foliage-speed-back);
+}
+
+.foliage__layer--middle {
+  z-index: 2;
+  color: var(--color-foliage-middle);
+  --leaf-duration: var(--foliage-speed-middle);
+}
+
+.foliage__layer--front {
+  z-index: 3;
+  color: var(--color-foliage-front);
+  --leaf-duration: var(--foliage-speed-front);
+}
+
+/* Transition seamlessly into the footer foundation. */
+
+.foliage-divider::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0;
+  z-index: 4;
+  height: 20%;
+  background: linear-gradient(
+    to bottom,
+    transparent,
+    var(--color-footer)
+  );
+  pointer-events: none;
+}
+
+@keyframes leafScrollLeft {
+  0% {
+    transform: translateX(0);
+  }
+
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.foliage-divider[data-paused="true"] .foliage__track {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .foliage__track {
+    animation-play-state: paused !important;
+    will-change: auto;
+  }
+
+  .foliage-motion-button {
+    display: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .foliage-divider {
+    height: 88px;
+  }
+}

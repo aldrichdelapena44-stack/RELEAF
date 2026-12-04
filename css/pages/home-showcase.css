@@ -1,0 +1,366 @@
+/* RELEAF - HOMEPAGE EDUCATIONAL SHOWCASES */
+
+.learning-showcase {
+  padding-block: var(--section-space);
+
+  color: var(--color-text-light);
+  background: var(--color-primary);
+}
+
+.learning-showcase + .learning-showcase {
+  padding-top: 0;
+}
+
+.learning-showcase .home-section-heading {
+  align-items: end;
+  margin-bottom: 24px;
+}
+
+.learning-showcase .home-section-heading__description {
+  color: var(--color-text-muted-dark);
+}
+
+.learning-showcase__heading {
+  display: grid;
+  gap: 12px;
+}
+
+.learning-showcase__heading h2 {
+  font-size: var(--font-section);
+}
+
+.learning-showcase__meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.showcase-pill {
+  display: inline-flex;
+  align-items: center;
+
+  padding: 7px 13px;
+
+  color: var(--color-text-primary);
+  background: var(--color-accent);
+
+  border-radius: var(--radius-pill);
+
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.learning-showcase__intro {
+  display: grid;
+  justify-items: start;
+  gap: 14px;
+}
+
+.learning-showcase__intro .btn-outline {
+  color: var(--color-text-light);
+  border-color: var(--color-text-muted-dark);
+}
+
+.learning-showcase__intro .btn-outline:hover {
+  color: var(--color-text-primary);
+  background: var(--color-accent);
+  border-color: var(--color-accent);
+}
+
+.learning-showcase .learning-card {
+  border-color: transparent;
+}
+
+.learning-showcase .learning-card__media {
+  background:
+    radial-gradient(
+      ellipse at center,
+      var(--color-background),
+      var(--color-surface-sage)
+    );
+}
+
+.learning-showcase .learning-card__body h3 {
+  color: var(--color-text-primary);
+}
+
+.learning-showcase .learning-card__description {
+  min-height: 4.8em;
+}
+
+/* =========================================================
+   WASTE CLASSIFICATION - FANNED POLAROID SHOWCASE
+   ========================================================= */
+
+.home-waste {
+  position: relative;
+
+  padding-block: var(--section-space);
+
+  background:
+    radial-gradient(
+      ellipse at 0% 100%,
+      var(--color-surface-sage),
+      transparent 43%
+    ),
+    radial-gradient(
+      ellipse at 100% 0%,
+      rgba(219, 228, 166, 0.45),
+      transparent 43%
+    ),
+    var(--color-background);
+}
+
+.home-waste__heading {
+  display: grid;
+  justify-items: center;
+  gap: 14px;
+
+  max-width: 720px;
+  margin: 0 auto 24px;
+
+  text-align: center;
+}
+
+.home-waste__heading h2 {
+  font-size: var(--font-section);
+}
+
+.home-waste__heading p {
+  max-width: 58ch;
+
+  color: var(--color-text-muted);
+
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
+.waste-polaroid {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  gap: 16px;
+  width: 100%;
+  min-width: 0;
+
+  text-align: center;
+}
+
+/* Rotate the image frame, not the readable text. */
+
+.waste-polaroid__frame {
+  position: relative;
+
+  display: grid;
+  place-items: center;
+
+  width: 100%;
+  aspect-ratio: 4 / 5;
+
+  padding: 14px;
+
+  background:
+    radial-gradient(
+      ellipse at center,
+      var(--color-background),
+      var(--color-surface-sage)
+    );
+
+  border: 7px solid var(--color-background);
+  border-radius: var(--radius-lg);
+
+  box-shadow: var(--shadow-medium);
+
+  transform:
+    translateY(var(--fan-offset, 0px))
+    rotate(var(--fan-angle, 0deg));
+
+  transition:
+    transform var(--transition-normal),
+    box-shadow var(--transition-normal);
+}
+
+.waste-polaroid__frame img {
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+
+  object-fit: contain;
+}
+
+.waste-polaroid__number {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+
+  min-width: 32px;
+  padding: 6px 9px;
+
+  color: var(--color-text-light);
+  background: var(--color-primary);
+
+  border-radius: var(--radius-pill);
+
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+.waste-polaroid__select {
+  position: absolute;
+  right: 7px;
+  bottom: 7px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  min-width: 66px;
+  min-height: 36px;
+  padding: 7px 12px;
+
+  color: var(--color-primary);
+  background: var(--color-background);
+
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-pill);
+
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.waste-polaroid__select:hover,
+.waste-polaroid__select[aria-pressed="true"] {
+  color: var(--color-text-primary);
+  background: var(--color-accent);
+}
+
+.waste-polaroid.is-selected .waste-polaroid__frame {
+  border-color: var(--color-accent);
+
+  transform:
+    translateY(-5px)
+    rotate(0deg)
+    scale(1.045);
+
+  box-shadow: var(--shadow-large);
+}
+
+.waste-polaroid:not(.is-selected):hover .waste-polaroid__frame {
+  transform:
+    translateY(-3px)
+    rotate(var(--fan-angle, 0deg));
+}
+
+.waste-polaroid__content {
+  display: grid;
+  justify-items: center;
+  gap: 8px;
+
+  width: 100%;
+  padding-top: 10px;
+}
+
+.waste-polaroid__content h3 {
+  color: var(--color-text-primary);
+
+  font-size: 1rem;
+  overflow-wrap: anywhere;
+}
+
+.waste-polaroid__meta {
+  color: var(--color-text-muted);
+  font-size: 0.78rem;
+}
+
+.waste-polaroid__link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  min-height: 44px;
+
+  color: var(--color-primary);
+
+  font-size: 0.83rem;
+  font-weight: 700;
+}
+
+.waste-polaroid__link:hover {
+  text-decoration: underline;
+}
+
+.fan-carousel__summary {
+  display: grid;
+  justify-items: center;
+  gap: 10px;
+
+  max-width: 720px;
+
+  margin: 20px auto 0;
+  padding: 22px 24px;
+
+  background: var(--color-background);
+
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+
+  text-align: center;
+}
+
+.fan-carousel__summary h3 {
+  font-size: 1.15rem;
+}
+
+.fan-carousel__summary p {
+  color: var(--color-text-muted);
+  font-size: 0.9rem;
+  line-height: 1.7;
+}
+
+.home-waste__all {
+  display: flex;
+  justify-content: center;
+
+  margin-top: 28px;
+}
+
+@media (max-width: 1100px) {
+
+  .waste-polaroid__frame {
+    transform: rotate(calc(var(--fan-angle, 0deg) * 0.4));
+  }
+}
+
+@media (max-width: 550px) {
+
+  .waste-polaroid__frame {
+    transform: none;
+  }
+
+  .waste-polaroid.is-selected .waste-polaroid__frame {
+    transform: none;
+  }
+
+  .waste-polaroid:not(.is-selected):hover .waste-polaroid__frame {
+    transform: none;
+  }
+
+  .learning-showcase + .learning-showcase {
+    padding-top: 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  .waste-polaroid__frame,
+  .waste-polaroid.is-selected .waste-polaroid__frame {
+    transition: none;
+    transform: none;
+  }
+
+  .waste-polaroid:not(.is-selected):hover .waste-polaroid__frame {
+    transform: none;
+  }
+}

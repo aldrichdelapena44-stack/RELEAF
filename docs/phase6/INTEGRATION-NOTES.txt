@@ -1,0 +1,78 @@
+RELEAF Phase 6.1 - browser integration notes
+
+SUPPORTED SYNCHRONIZATION
+
+Only the selected non-guest local profile's display name and original-plant
+garden reminders synchronize. Reminder fields are plantId, plantingDate,
+harvestDate, daysToHarvest and readHarvestDate. Original harvest mappings remain
+authoritative. Unknown plants and inconsistent dates/durations are rejected.
+
+The existing local profile and stable account-... owner ID remain in place.
+Server identity is a separate authenticated identity. The UI requires explicit
+linking after shared sign-in; signing in alone does not import/upload the garden.
+The existing local password record, local role, other owners, guest records,
+weather preferences, photos and videos are never submitted by this integration.
+Shared account registration requires its own password; there is no automatic
+transfer of local password hashes or local Admin privileges.
+
+The journal uses IndexedDB releaf-shared-sync, owners store. The server session
+cookie is HttpOnly; the CSRF value is held in JavaScript memory only. The runtime
+pins every sync request to the engine's original server user and instance IDs,
+and its minimum previously observed server cursor. Restoring an older database
+must not silently accept a mutation before the browser notices lost history.
+Server responses are applied only while the captured local owner remains active.
+
+LOCAL APPLICATION AND NAME COLLISIONS
+
+The local apply bridge clones the account envelope, checks the active owner and
+expected current values, validates every profile/reminder change, and validates
+the complete candidate against the existing account and original harvest rules.
+It then makes one localStorage write. Invalid data or a same-role local name
+collision rejects the entire batch without partially applying another record.
+The Profile page offers Keep this device / Use shared version for conflicts.
+A shared name that collides with another local profile needs a compatible name
+or the local-name choice; the bridge never silently changes another account.
+
+The existing local account envelope uses version 3 at releaf:v1:account-state.
+Its stable IDs, password records and unrelated owners remain intact. The new
+account-data event contains only the source of the change, not stored account
+or credential contents. The service worker continues to cache public release
+assets; the /api/v1 path is outside its static inventory and is not cached.
+
+CROSS-TAB LIMIT
+
+Web Locks serialize synchronization runs for the same local owner across tabs.
+The existing local account/reminder service still performs synchronous
+localStorage read/modify/write operations. Those old local writers do not join
+the asynchronous synchronization lock. The bridge checks the envelope again
+before its one write, but localStorage has no atomic compare-and-swap across
+tabs. A remaining inter-tab race is therefore possible between that final check
+and the write. This work does not claim full local cross-tab serializability.
+
+For this foundation, edit a local garden in one RELEAF tab at a time. Other
+devices can synchronize independently; server record revisions and conflicts
+protect shared writes. A later migration of the local account/reminder store
+to transactional IndexedDB is needed for a stronger same-browser multi-tab
+editing guarantee. Do not clear local storage to work around a conflict.
+
+EXECUTION AND SCOPE
+
+The backend and app must share an origin for cookie authentication and API
+requests. The user's established http://127.0.0.1:8122 origin is preserved by
+the backend launcher. A different hostname or port has different browser data.
+
+Static-only hosting leaves the existing local app usable; Shared account
+reports that the backend is unavailable. Shared account actions time out after
+12 seconds. Automatic attempts occur on local changes, reconnect, page focus
+and visibility; an unavailable backend does not trigger a polling retry loop.
+
+Shared sign-in needs a connection. Offline editing and the durable journal do
+not create an offline server session or bypass authentication. Pausing sync
+retains binding/history so a different remote identity cannot silently take
+over that local owner's journal. Local profile reset does not delete server
+records or shared accounts. Reset invalidates in-flight local-owner work, waits
+for that owner's synchronization lock, then removes only that owner's journal.
+The existing reset handler awaits journal cleanup. If that final step fails,
+the UI reports partial completion and offers Retry sync cleanup; it does not
+claim all local data was removed. Media uploads, public hosting, recovery email,
+and completion of the entire multi-user roadmap are not part of this bridge.

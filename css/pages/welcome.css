@@ -1,0 +1,617 @@
+/*
+ * RELEAF — Minimal Welcome Screen
+ * Modern Botanical Editorial visual system.
+ * Decorative foliage uses only the approved RELEAF green palette.
+ */
+
+.welcome-screen {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+
+  display: grid;
+  grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+  align-items: center;
+  gap: clamp(28px, 5vw, 76px);
+
+  width: min(100%, var(--layout-max-width));
+  min-height: 100vh;
+  min-height: 100svh;
+
+  margin-inline: auto;
+  padding: clamp(32px, 5vw, 72px) clamp(24px, 5vw, 72px);
+
+  background:
+    radial-gradient(
+      ellipse at 10% 100%,
+      rgba(219, 228, 166, 0.30),
+      transparent 54%
+    ),
+    var(--color-background);
+}
+
+/* Corner foliage is injected as decorative inline SVG by welcome.js. */
+
+.welcome-foliage {
+  position: absolute;
+  z-index: 0;
+  bottom: -2px;
+
+  display: block;
+  width: clamp(210px, 28vw, 420px);
+  height: auto;
+  max-height: 48%;
+
+  overflow: visible;
+  opacity: 0.94;
+  pointer-events: none;
+  user-select: none;
+}
+
+.welcome-foliage--left {
+  left: -12px;
+}
+
+.welcome-foliage--right {
+  right: -12px;
+  transform: scaleX(-1);
+  transform-origin: center bottom;
+}
+
+.welcome-foliage__layer {
+  transform-box: fill-box;
+  transform-origin: 12% 100%;
+  will-change: transform;
+}
+
+.welcome-foliage__layer--back {
+  animation: leafSwaySlow 8s ease-in-out infinite;
+}
+
+.welcome-foliage__layer--middle {
+  transform-origin: 20% 100%;
+  animation: leafSwayMedium 6.5s ease-in-out infinite;
+}
+
+.welcome-foliage__layer--front {
+  transform-origin: 15% 100%;
+  animation: leafSwayFast 5s ease-in-out infinite;
+}
+
+.welcome-content,
+.welcome-art {
+  position: relative;
+  z-index: 2;
+  min-width: 0;
+}
+
+/*
+ * Keep the original title and description available to assistive
+ * technology while removing them from the visible minimalist layout.
+ */
+
+.welcome-content h1,
+.welcome-description {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  overflow: hidden !important;
+  clip: rect(0, 0, 0, 0) !important;
+  clip-path: inset(50%) !important;
+  white-space: nowrap !important;
+  border: 0 !important;
+}
+
+.welcome-content .eyebrow,
+.welcome-note,
+.welcome-resume,
+.welcome-art__badge {
+  display: none !important;
+}
+
+.welcome-content {
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  gap: clamp(24px, 3.2vw, 38px);
+  width: 100%;
+  text-align: center;
+}
+
+.welcome-logo {
+  position: relative;
+  width: min(100%, 390px);
+  aspect-ratio: 3 / 1;
+  overflow: hidden;
+  flex: 0 0 auto;
+}
+
+.welcome-logo img {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+
+  display: block;
+  width: 100%;
+  max-width: none;
+  height: auto;
+
+  transform: translate(-50%, -50%) scale(2.6);
+}
+
+/* Override the older UAT logo width while retaining its wordmark crop. */
+
+html.releaf-polish #welcome-screen .welcome-logo {
+  width: min(100%, 390px) !important;
+  max-width: 390px !important;
+}
+
+html.releaf-polish #welcome-screen .welcome-logo img[src*="releaf_logo_wordmark"] {
+  width: 100% !important;
+  max-width: none !important;
+}
+
+.welcome-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  width: 100%;
+}
+
+#main-content #welcome-screen .welcome-actions .btn {
+  min-height: 52px;
+  padding-inline: clamp(18px, 2vw, 26px);
+  white-space: nowrap;
+}
+
+html.releaf-polish #welcome-screen .welcome-content h1[tabindex="-1"]:focus-visible {
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+/* Clean, balanced birdcage card. */
+
+.welcome-art {
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  gap: clamp(14px, 2vw, 24px);
+
+  width: min(100%, 620px);
+  justify-self: center;
+  padding: clamp(24px, 4vw, 48px);
+
+  color: var(--color-text-light);
+  background:
+    radial-gradient(
+      circle at 50% 32%,
+      rgba(74, 95, 75, 0.92),
+      transparent 62%
+    ),
+    #273628;
+
+  border: 1px solid rgba(219, 228, 166, 0.10);
+  border-radius: clamp(24px, 3vw, 34px);
+  box-shadow: var(--shadow-large);
+  overflow: hidden;
+}
+
+/* The top badge is intentionally removed from the visual composition. */
+
+.welcome-art__badge {
+  display: none !important;
+}
+
+/* Arched botanical aviary. */
+
+.aviary {
+  position: relative;
+  width: min(100%, 520px);
+  aspect-ratio: 500 / 540;
+  margin-inline: auto;
+}
+
+.aviary__frame {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.aviary__interior {
+  fill: #354636;
+  fill-opacity: 0.76;
+}
+
+.aviary__arch {
+  fill: none;
+  stroke: #DBE4A6;
+  stroke-width: 3;
+  stroke-linecap: round;
+}
+
+.aviary__bars {
+  fill: none;
+  stroke: #DBE4A6;
+  stroke-width: 1.5;
+  stroke-opacity: 0.20;
+}
+
+.aviary__perch {
+  fill: none;
+  stroke: #DBE4A6;
+  stroke-width: 6;
+  stroke-linecap: round;
+}
+
+.aviary__base {
+  fill: #DBE4A6;
+}
+
+.aviary__foliage {
+  color: #DBE4A6;
+  fill: currentColor;
+}
+
+.aviary__foliage--right {
+  color: #4A5F4B;
+}
+
+/*
+ * The bird is centered over the perch. The former walk and hop wrappers
+ * remain for markup compatibility, but neither is given travel animation.
+ */
+
+.aviary__runway {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 21%;
+  height: 54%;
+
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+
+  pointer-events: none;
+}
+
+.aviary__walk {
+  display: block;
+  width: 68%;
+  max-width: 360px;
+  flex: 0 0 auto;
+  transform: none;
+  animation: none;
+  will-change: auto;
+}
+
+.aviary__hop {
+  position: relative;
+  width: 100%;
+  transform: none;
+  transform-origin: 50% 82%;
+  animation: none;
+}
+
+.aviary__bird {
+  display: block;
+  width: 100%;
+  height: auto;
+
+  filter: drop-shadow(0 12px 12px rgba(0, 0, 0, 0.18));
+  transform-origin: 50% 80%;
+  animation: birdBreathing 5.8s ease-in-out infinite;
+}
+
+/* Tears are overlaid on the transparent square mascot artwork. */
+
+.aviary__tears {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  display: none;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  pointer-events: none;
+}
+
+.aviary[data-mood="crying"] .aviary__tears {
+  display: block;
+}
+
+.aviary__tear {
+  opacity: 0;
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: tearFall 2.15s ease-in infinite;
+}
+
+.aviary__tear--right {
+  animation-delay: 1.05s;
+}
+
+.aviary__tear-shape {
+  fill: #DBE4A6;
+  stroke: rgba(248, 247, 239, 0.75);
+  stroke-width: 3;
+}
+
+.aviary__tear-highlight {
+  fill: rgba(248, 247, 239, 0.82);
+}
+
+.aviary[data-mood="crying"] .aviary__hop {
+  transform: translateY(3px) rotate(1.5deg);
+}
+
+.aviary[data-mood="crying"] .aviary__bird {
+  animation-name: birdCryingBreath;
+}
+
+.aviary[data-paused="true"] .aviary__bird,
+.aviary[data-paused="true"] .aviary__tear {
+  animation-play-state: paused;
+}
+
+.aviary-motion-button {
+  min-height: 44px;
+  padding: 9px 18px;
+
+  color: var(--color-text-light);
+  background: transparent;
+  border: 1px solid rgba(248, 247, 239, 0.68);
+  border-radius: var(--radius-pill);
+
+  font: inherit;
+  font-size: var(--font-sm);
+  cursor: pointer;
+}
+
+.aviary-motion-button:hover {
+  color: var(--color-text-primary);
+  background: var(--color-accent);
+}
+
+.aviary-motion-button:focus-visible {
+  outline: 3px solid #DBE4A6;
+  outline-offset: 4px;
+}
+
+/* Steady, gentle breathing — no walking, hopping or wandering. */
+
+@keyframes birdBreathing {
+  0%, 100% {
+    transform: translateY(0) scale(1);
+  }
+
+  50% {
+    transform: translateY(-2px) scale(1.008);
+  }
+}
+
+@keyframes birdCryingBreath {
+  0%, 100% {
+    transform: translateY(2px) rotate(1.5deg) scale(0.99);
+  }
+
+  50% {
+    transform: translateY(4px) rotate(2deg) scale(0.995);
+  }
+}
+
+@keyframes tearFall {
+  0%, 10% {
+    opacity: 0;
+    transform: translateY(-3px) scale(0.82);
+  }
+
+  22%, 70% {
+    opacity: 0.96;
+  }
+
+  100% {
+    opacity: 0;
+    transform: translateY(42px) scale(1);
+  }
+}
+
+/* Three gently staggered wind layers for the corner foliage. */
+
+@keyframes leafSwaySlow {
+  0%, 100% {
+    transform: rotate(-1.2deg) translateY(0);
+  }
+
+  50% {
+    transform: rotate(1.4deg) translateY(-2px);
+  }
+}
+
+@keyframes leafSwayMedium {
+  0%, 100% {
+    transform: rotate(1.3deg) translateY(0);
+  }
+
+  50% {
+    transform: rotate(-1.7deg) translateY(-2px);
+  }
+}
+
+@keyframes leafSwayFast {
+  0%, 100% {
+    transform: rotate(-1.5deg) translateY(0);
+  }
+
+  50% {
+    transform: rotate(2deg) translateY(-3px);
+  }
+}
+
+@media (max-width: 850px) {
+  .welcome-screen {
+    grid-template-columns: minmax(0, 1fr);
+    max-width: 720px;
+    gap: clamp(22px, 4vw, 34px);
+    padding: 30px 22px 54px;
+  }
+
+  .welcome-content {
+    gap: 22px;
+  }
+
+  .welcome-logo {
+    width: min(100%, 340px);
+  }
+
+  html.releaf-polish #welcome-screen .welcome-logo {
+    width: min(100%, 340px) !important;
+    max-width: 340px !important;
+  }
+
+  .welcome-art {
+    width: min(100%, 560px);
+    padding: clamp(20px, 4vw, 30px);
+  }
+
+  .welcome-foliage {
+    width: min(42vw, 270px);
+    max-height: 34%;
+    opacity: 0.72;
+  }
+}
+
+@media (max-width: 420px) {
+  .welcome-screen {
+    padding-inline: 16px;
+  }
+
+  .welcome-actions {
+    gap: 10px;
+  }
+
+  #main-content #welcome-screen .welcome-actions .btn {
+    min-height: 48px;
+    padding-inline: 16px;
+    font-size: 14px;
+  }
+
+  .welcome-art {
+    padding: 18px;
+    border-radius: 22px;
+  }
+
+  .aviary__walk {
+    width: 70%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .welcome-foliage__layer,
+  .aviary__bird,
+  .aviary__tear {
+    animation: none !important;
+    transform: none !important;
+    will-change: auto;
+  }
+
+  .aviary[data-mood="crying"] .aviary__tear {
+    opacity: 1;
+  }
+
+  .aviary-motion-button {
+    display: none;
+  }
+}
+
+/* RELEAF FULL-WIDTH WELCOME CORNERS */
+
+#main-content #welcome-screen.welcome-screen {
+    position: relative;
+    width: 100%;
+    max-width: none;
+    margin-inline: 0;
+    overflow: hidden;
+    background: #F8F7EF;
+
+    padding-inline: calc(
+        max(0px, (100% - var(--layout-max-width)) / 2)
+        + clamp(24px, 5vw, 72px)
+    );
+}
+
+#main-content #welcome-screen .welcome-foliage {
+    position: absolute;
+    bottom: 0;
+}
+
+#main-content #welcome-screen .welcome-foliage--left {
+    left: 0;
+    right: auto;
+}
+
+#main-content #welcome-screen .welcome-foliage--right {
+    right: 0;
+    left: auto;
+}
+
+@media (max-width: 850px) {
+    #main-content #welcome-screen.welcome-screen {
+        padding-inline: 22px;
+    }
+}
+
+@media (max-width: 420px) {
+    #main-content #welcome-screen.welcome-screen {
+        padding-inline: 16px;
+    }
+}
+
+
+
+/* RELEAF WELCOME LOGO - FULL WORDMARK */
+
+html #main-content #welcome-screen .welcome-logo {
+    position: relative !important;
+    display: block !important;
+    width: 100% !important;
+    max-width: 320px !important;
+    height: auto !important;
+    aspect-ratio: 930 / 338 !important;
+    overflow: hidden !important;
+    margin-inline: auto !important;
+}
+
+/* Preserve the complete displayed logo. */
+
+html #main-content #welcome-screen .welcome-logo img {
+    position: static !important;
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    object-fit: contain !important;
+    transform: none !important;
+    overflow: visible !important;
+}
+
+/* Remove only the original PNG's excess transparent padding. */
+
+html #main-content #welcome-screen
+.welcome-logo img[src*="releaf_logo_wordmark.png"] {
+    position: absolute !important;
+    width: 215.053763% !important;
+    max-width: none !important;
+    height: auto !important;
+    left: -51.612903% !important;
+    top: -239.644970% !important;
+    right: auto !important;
+    bottom: auto !important;
+    transform: none !important;
+}

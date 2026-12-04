@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description" content="RELEAF - Your Guide to Sustainable Living. Explore plants, pest control, soil health and responsible waste management.">
+
+  <title>RELEAF | Your Guide to Sustainable Living</title>
+
+  <link rel="icon" href="./favicon.ico">
+
+
+
+
+
+
+  <link rel="stylesheet" href="./css/tokens.css">
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="./css/layout.css">
+  <link rel="stylesheet" href="./css/components.css">
+  <link rel="stylesheet" href="./css/components/cards.css">
+  <link rel="stylesheet" href="./css/components/search.css">
+  <link rel="stylesheet" href="./css/components/motion.css">
+  <link rel="stylesheet" href="./css/components/foliage.css">
+  <link rel="stylesheet" href="./css/pages/welcome.css">
+  <link rel="stylesheet" href="./css/pages/profile.css">
+  <link rel="stylesheet" href="./css/pages/connected-account.css">
+  <link rel="stylesheet" href="./css/pages/home.css">
+  <link rel="stylesheet" href="./css/components/carousel.css">
+  <link rel="stylesheet" href="./css/pages/home-showcase.css">
+  <link rel="stylesheet" href="./css/pages/home-learning.css">
+  <link rel="stylesheet" href="./css/pages/home-media.css">
+  <link rel="stylesheet" href="./css/pages/education.css">
+  <link rel="stylesheet" href="./css/pages/plantation-guides.css">
+  <link rel="stylesheet" href="./css/pages/pests.css">
+  <link rel="stylesheet" href="./css/pages/waste.css">
+  <link rel="stylesheet" href="./css/pages/info.css">
+  <link rel="stylesheet" href="./css/pages/media.css">
+  <link rel="stylesheet" href="./css/pages/garden.css">
+  <link rel="stylesheet" href="./css/pages/capture.css">
+  <link rel="stylesheet" href="./css/pages/weather.css">
+  <link rel="stylesheet" href="./css/responsive.css">
+  <link rel="stylesheet" href="./css/components/pwa.css">
+  <link rel="stylesheet" href="./css/components/uat-polish.css">
+  <meta name="theme-color" content="#273628">
+  <link rel="manifest" href="./site.webmanifest">
+  <link rel="stylesheet" href="./fonts/manrope/wght.css">
+  <link rel="stylesheet" href="./fonts/dm-sans/wght.css">
+</head>
+
+<body>
+
+<div class="app-container" id="app">
+
+  <a class="skip-link" id="skip-to-content" href="#main-content">
+    Skip to main content
+  </a>
+
+  <div class="site-chrome" id="site-chrome" hidden>
+
+    <header class="site-header" id="site-header"></header>
+
+    <nav class="site-navigation"
+         id="site-navigation"
+         aria-label="Quick navigation"></nav>
+
+  </div>
+
+  <main id="main-content" tabindex="-1">
+
+    <section class="welcome-screen"
+             id="welcome-screen"
+             aria-labelledby="welcome-title">
+
+      <div class="welcome-content">
+
+        <div class="welcome-logo">
+          <img src="./img/banners/releaf_logo_wordmark.png"
+               alt="RELEAF">
+        </div>
+
+        <span class="eyebrow">
+          YOUR GUIDE TO SUSTAINABLE LIVING
+        </span>
+
+        <h1 id="welcome-title" tabindex="-1">
+          Grow greener.<br>
+          <span>Live sustainably.</span>
+        </h1>
+
+        <p class="welcome-description">
+          Discover plants, care for your garden, identify common pests
+          and learn practical ways to protect the environment.
+        </p>
+
+        <div class="welcome-actions">
+
+          <a class="btn btn-primary"
+             href="#/profile/setup?mode=create">
+            Create an Account
+          </a>
+
+          <a class="btn btn-outline"
+             href="#/profile/setup?mode=login">
+            Login
+          </a>
+
+        </div>
+
+        <a class="welcome-resume"
+           id="welcome-resume"
+           href="#/home"
+           hidden>
+          Continue to Home
+        </a>
+
+        <p class="welcome-note">
+          Learn. Grow. Make greener choices.
+        </p>
+
+      </div>
+
+      <div class="welcome-art">
+
+        <span class="welcome-art__badge">
+          A LITTLE GREEN MAKES A DIFFERENCE
+        </span>
+
+        <div class="aviary" id="welcome-aviary" data-paused="false">
+
+          <svg class="aviary__frame"
+               viewBox="0 0 500 540"
+               aria-hidden="true"
+               focusable="false">
+
+            <!-- Botanical arched enclosure -->
+
+            <path class="aviary__interior"
+                  d="M70 455 V240 C70 125 150 52 250 52 C350 52 430 125 430 240 V455 Z"/>
+
+            <path class="aviary__arch"
+                  d="M54 458 V240 C54 113 142 35 250 35 C358 35 446 113 446 240 V458"/>
+
+            <path class="aviary__arch"
+                  d="M70 455 V240 C70 125 150 52 250 52 C350 52 430 125 430 240 V455"/>
+
+            <path class="aviary__bars"
+                  d="M115 455 V180
+                     M155 455 V115
+                     M200 455 V75
+                     M250 455 V52
+                     M300 455 V75
+                     M345 455 V115
+                     M385 455 V180"/>
+
+            <!-- Perch -->
+
+            <path class="aviary__perch"
+                  d="M92 425 Q250 438 408 425"/>
+
+            <rect class="aviary__base"
+                  x="48" y="455"
+                  width="404" height="22" rx="11"/>
+
+            <!-- Left foliage -->
+
+            <g class="aviary__foliage aviary__foliage--left">
+
+              <path d="M90 470 Q35 360 53 245"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="4"/>
+
+              <path d="M58 302 Q5 300 8 253 Q55 264 58 302Z"/>
+              <path d="M58 328 Q96 272 128 296 Q100 339 58 328Z"/>
+              <path d="M67 358 Q15 367 6 322 Q53 320 67 358Z"/>
+              <path d="M78 391 Q126 333 151 363 Q124 405 78 391Z"/>
+              <path d="M89 435 Q17 435 14 385 Q66 386 89 435Z"/>
+
+            </g>
+
+            <!-- Right foliage -->
+
+            <g class="aviary__foliage aviary__foliage--right">
+
+              <path d="M410 470 Q465 350 447 220"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="4"/>
+
+              <path d="M445 280 Q487 229 496 263 Q480 303 445 280Z"/>
+              <path d="M445 317 Q398 266 374 295 Q403 335 445 317Z"/>
+              <path d="M438 353 Q488 310 499 348 Q478 377 438 353Z"/>
+              <path d="M425 396 Q374 348 353 378 Q385 412 425 396Z"/>
+              <path d="M414 437 Q474 388 493 429 Q451 460 414 437Z"/>
+
+            </g>
+
+          </svg>
+
+          <div class="aviary__runway">
+
+            <div class="aviary__walk">
+
+              <div class="aviary__hop">
+
+                <img class="aviary__bird"
+                     src="./img/banners/ic_greeting_bird.png"
+                     alt="RELEAF green bird mascot">
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+        <button type="button"
+                class="aviary-motion-button"
+                id="aviary-motion-button"
+                aria-controls="welcome-aviary">
+          Pause bird motion
+        </button>
+
+      </div>
+
+    </section>
+
+    <div id="route-view" hidden></div>
+
+  </main>
+
+  <footer class="site-footer"
+          id="site-footer"
+          hidden></footer>
+
+  <div class="floating-actions"
+       id="floating-actions"
+       hidden></div>
+
+  <dialog class="menu-drawer"
+          id="menu-drawer"
+          aria-labelledby="menu-title"></dialog>
+</div>
+
+<noscript>
+  <p class="noscript-message">
+    Please enable JavaScript to use RELEAF's interactive learning features.
+  </p>
+</noscript>
+
+</body>
+</html>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="20" height="20"
+     viewBox="0 0 24 24"
+     preserveAspectRatio="none" opacity="1">
+  <path d="M9.29,6.71a1,1 0,0 1,1.42 0l4.59,4.59a1,1 0,0 1,0 1.4l-4.59,4.59a1,1 0,1 1,-1.42 -1.42L13.17,12 9.29,8.12a1,1 0,0 1,0 -1.41z" fill="#2E7D32" fill-opacity="1" fill-rule="nonzero" stroke="none" stroke-width="0" stroke-opacity="1" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="4" />
+</svg>

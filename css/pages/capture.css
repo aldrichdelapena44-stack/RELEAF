@@ -1,0 +1,214 @@
+/* =========================================================
+   RELEAF - LIVE CAMERA AND PERSISTENT MEDIA
+   ========================================================= */
+
+.camera-viewfinder--live {
+  position: relative;
+  padding: 0;
+  min-height: 300px;
+  background: #1B261C;
+}
+
+.camera-viewfinder--live video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-height: 540px;
+  object-fit: contain;
+  background: #1B261C;
+}
+
+.camera-viewfinder--live .camera-corner {
+  z-index: 2;
+}
+
+.camera-placeholder {
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: 18px;
+  min-height: 300px;
+  padding: 26px;
+}
+
+.camera-placeholder .ui-icon {
+  width: 58px;
+  height: 58px;
+  color: var(--color-accent, #DBE4A6);
+}
+
+.camera-placeholder h2 {
+  color: #F8F7EF;
+}
+
+.camera-placeholder p {
+  color: #D0D8C7;
+}
+
+.camera-viewfinder [hidden] {
+  display: none !important;
+}
+
+.camera-audio-option {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 44px;
+  margin-top: 20px;
+  color: var(--color-text-light, #F8F7EF);
+  font-size: 0.9rem;
+}
+
+.camera-audio-option input {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  accent-color: #DBE4A6;
+}
+
+.camera-panel .btn-secondary {
+  color: #252D1E;
+  background: #F8F7EF;
+}
+
+.camera-panel .camera-controls .btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+/* Shared stored media */
+
+.stored-preview {
+  display: grid;
+  width: 100%;
+  min-width: 0;
+  gap: 8px;
+  place-items: center;
+}
+
+.stored-preview img,
+.stored-preview video {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+.stored-preview video {
+  background: #1B261C;
+}
+
+.stored-preview__error {
+  color: var(--color-error, #A12626);
+  font-size: 0.85rem;
+  line-height: 1.6;
+}
+
+.stored-preview__error:empty {
+  display: none;
+}
+
+.media-viewer__stage .stored-preview__error,
+.video-spotlight .stored-preview__error {
+  color: #FFE1D8;
+}
+
+/* Gallery previews */
+
+.media-gallery-card__preview {
+  min-height: 180px;
+}
+
+.media-gallery-card__preview .stored-preview {
+  max-height: 100%;
+}
+
+.media-gallery-card__preview img,
+.media-gallery-card__preview video {
+  max-height: 220px;
+  object-fit: contain;
+}
+
+.media-gallery-card__body .btn {
+  min-height: 44px;
+  text-align: center;
+}
+
+/* Dedicated media viewers */
+
+.media-viewer__stage .stored-preview {
+  width: 100%;
+}
+
+.media-viewer__stage img,
+.media-viewer__stage video {
+  max-height: 70vh;
+}
+
+/* Homepage dynamic media */
+
+.video-spotlight--dynamic {
+  aspect-ratio: auto;
+  min-height: 340px;
+}
+
+.spotlight-saved-collection {
+  display: grid;
+  gap: 18px;
+  width: 100%;
+}
+
+.spotlight-saved-record {
+  display: grid;
+  justify-items: center;
+  gap: 12px;
+  min-width: 0;
+  padding: 14px;
+  background: rgba(248, 247, 239, 0.07);
+  border: 1px solid rgba(219, 228, 166, 0.22);
+  border-radius: 14px;
+}
+
+.spotlight-saved-record h3 {
+  font-size: 1.05rem;
+  color: #DBE4A6;
+}
+
+.spotlight-saved-record img,
+.spotlight-saved-record video {
+  max-height: 240px;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+.spotlight-saved-record p {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+.media-gallery-grid[hidden] {
+  display: none !important;
+}
+
+@media (max-width: 550px) {
+  .camera-viewfinder--live {
+    min-height: 250px;
+  }
+
+  .camera-placeholder {
+    min-height: 250px;
+  }
+
+  .camera-audio-option {
+    align-items: flex-start;
+  }
+
+  .spotlight-saved-record {
+    padding: 12px;
+  }
+
+  .spotlight-saved-record .btn {
+    width: 100%;
+  }
+}
